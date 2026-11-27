@@ -36,6 +36,17 @@
     },
     {
       "rank": 4,
+      "systemName": "Lingxi AI Assistant (Kimi-K3)",
+      "organization": "China Mobile (Hangzhou) Information Technology Co., Ltd (中移（杭州）信息技术有限公司)",
+      "scoreDisplay": "95.28%",
+      "scoreValue": 95.28,
+      "sourceUrl": "https://github.com/LingxiClaw/lingxiclaw-webvoyager-kimi-k3-revised/blob/ec8bc0e8424304faa6004fba018052f571560c19/REPORT.md",
+      "notesShort": "Self-reported 586/615 on an adapted WebVoyager set (28 canonical IDs omitted; 118 retained prompts revised). Kimi K3, 40 browser calls per execution, Doubao judge. Frozen inputs and outcomes match previously collected evidence; independent single-pass execution is unverified. See methodology.",
+      "reportedAt": "2026-11-27",
+      "isNew": true
+    },
+    {
+      "rank": 5,
       "systemName": "Magnitude",
       "organization": "Magnitude",
       "scoreDisplay": "93.9%",
@@ -46,7 +57,7 @@
       "reportedAt": "2025-07"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "systemName": "Surfer-H + Holo1",
       "organization": "H Company",
       "scoreDisplay": "92.2%",
@@ -57,7 +68,7 @@
       "reportedAt": "2025-06"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "systemName": "browser-control (Opus 4.8)",
       "organization": "browser-control",
       "scoreDisplay": "90.41%",
@@ -69,7 +80,7 @@
       "isNew": true
     },
     {
-      "rank": 7,
+      "rank": 8,
       "systemName": "Browserable",
       "organization": "Browserable",
       "scoreDisplay": "90.4%",
@@ -80,7 +91,7 @@
       "reportedAt": "2025-04"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "systemName": "Browser Use",
       "organization": "Browser Use",
       "scoreDisplay": "89.1%",
@@ -91,7 +102,7 @@
       "reportedAt": "2024-12"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "systemName": "GLM-5V-Turbo",
       "organization": "Z.ai",
       "scoreDisplay": "88.5%",
@@ -99,17 +110,6 @@
       "sourceUrl": "https://docs.z.ai/guides/vlm/glm-5v-turbo",
       "notesShort": "Multimodal vision model optimized for GUI automation and coding tasks.",
       "reportedAt": "2026-04",
-      "isNew": true
-    },
-    {
-      "rank": 10,
-      "systemName": "Lingxi AI Assistant (Kimi-K3)",
-      "organization": "China Mobile (Hangzhou) Information Technology Co., Ltd (中移（杭州）信息技术有限公司)",
-      "scoreDisplay": "87.15%",
-      "scoreValue": 87.15,
-      "sourceUrl": "https://github.com/LingxiClaw/lingxiclaw-webvoyager-kimi-k3/blob/ed3a47118044538e9bf1192e8c8859cf7be717e2/REPORT.md",
-      "notesShort": "Self-reported with ydy-kimi-K3 and a custom Doubao judge on 615 date-adjusted tasks (28 excluded), with 40 counted browser calls per execution and 536/615 successes after seven execution-error retries (529/615 on initial dispatch).",
-      "reportedAt": "2026-11-24",
       "isNew": true
     },
     {

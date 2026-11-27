@@ -23,8 +23,8 @@ Browser agents · Agent scope · 23 entries tracked
 | 1 | browser-control (Fable 5) **(new)** | Om Labs | [99.19%](https://github.com/omxyz/webvoyager) |
 | 2 | Alumnium **(new)** | Alumnium | [98.5%](https://alumnium.ai/blog/webvoyager-benchmark/) |
 | 3 | Surfer 2 | H Company | [97.1%](https://hcompany.ai/surfer-2) |
-| 4 | Magnitude | Magnitude | [93.9%](https://github.com/magnitudedev/webvoyager) |
-| 5 | Surfer-H + Holo1 | H Company | [92.2%](https://arxiv.org/pdf/2506.02865) |
+| 4 | Lingxi AI Assistant (Kimi-K3) **(new)** | China Mobile (Hangzhou) Information Technology Co., Ltd (中移（杭州）信息技术有限公司) | [95.28%](https://github.com/LingxiClaw/lingxiclaw-webvoyager-kimi-k3-revised/blob/ec8bc0e8424304faa6004fba018052f571560c19/REPORT.md) |
+| 5 | Magnitude | Magnitude | [93.9%](https://github.com/magnitudedev/webvoyager) |
 
 [See all 23 entries →](https://leaderboard.steel.dev/leaderboards/webvoyager)
 
