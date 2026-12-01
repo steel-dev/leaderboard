@@ -940,7 +940,7 @@ export const benchmarkPages: BenchmarkPageData[] = [
         { label: "Original Mind2Web project", url: "https://osu-nlp-group.github.io/Mind2Web/" },
       ],
       relatedBenchmarks: ["webvoyager", "webarena", "clawbench"],
-      lastUpdated: "2026-10-11",
+      lastUpdated: "2026-12-01",
     },
     results: benchmarkResults("mind2web") ?? [],
   },
