@@ -39,7 +39,7 @@ ${benchmarkCategoryLabels[meta.category]} · ${benchmarkScopeLabels[meta.scope]}
   }
 
   const table = [
-    "| Rank | System | Organization | Score |",
+    `| Rank | System | Organization | ${meta.scoreLabel ?? "Score"} |`,
     "| ---: | ------ | ------------ | ----- |",
     ...top.map(renderRow),
   ].join("\n");

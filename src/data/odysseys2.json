@@ -1,0 +1,329 @@
+{
+  "odysseys2": [
+    {
+      "rank": 1,
+      "systemName": "BrowserCode + GPT-6 Astra (default)",
+      "organization": "OpenAI",
+      "scoreDisplay": "47%",
+      "scoreValue": 47,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 47/100 fully completed; mean final rubric score 84.6/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 2,
+      "systemName": "Browser Use Pi + GPT-5.6 Luna (max)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "22%",
+      "scoreValue": 22,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 22/100 fully completed; mean final rubric score 71.9/100; max effort; 4 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 3,
+      "systemName": "BrowserCode + Claude Opus 5.5 (high)",
+      "organization": "Anthropic",
+      "scoreDisplay": "18%",
+      "scoreValue": 18,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 18/100 fully completed; mean final rubric score 71.2/100 after zero-score policy; high effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 4,
+      "systemName": "BrowserCode + GPT-5.6 Sol (default)",
+      "organization": "OpenAI",
+      "scoreDisplay": "15%",
+      "scoreValue": 15,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 15/100 fully completed; mean final rubric score 62.0/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 5,
+      "systemName": "Browser Use Pi + GPT-5.6 Luna (xhigh)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "14%",
+      "scoreValue": 14,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 14/100 fully completed; mean final rubric score 68.6/100; xhigh effort; 7 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 6,
+      "systemName": "BrowserCode + Grok 4.7 (high)",
+      "organization": "xAI",
+      "scoreDisplay": "13%",
+      "scoreValue": 13,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 13/100 fully completed; mean final rubric score 68.2/100 after zero-score policy; high effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 7,
+      "systemName": "BrowserCode + GPT-5.6 Luna (max)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "11%",
+      "scoreValue": 11,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 11/100 fully completed; mean final rubric score 63.0/100; max effort; 6 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 8,
+      "systemName": "BrowserCode + GPT-5.6 Luna (xhigh)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "11%",
+      "scoreValue": 11,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 11/100 fully completed; mean final rubric score 61.6/100; xhigh effort; 9 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 9,
+      "systemName": "BrowserCode + GPT-5.6 Luna (high)",
+      "organization": "OpenAI",
+      "scoreDisplay": "8%",
+      "scoreValue": 8,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 8/100 fully completed; mean final rubric score 59.7/100 after zero-score policy; high effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 10,
+      "systemName": "Browser Use Pi + GPT-5.6 Luna (high)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "8%",
+      "scoreValue": 8,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 8/100 fully completed; mean final rubric score 59.2/100; high effort; 13 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 11,
+      "systemName": "BrowserCode + Claude Fable 5 (default)",
+      "organization": "Anthropic",
+      "scoreDisplay": "4%",
+      "scoreValue": 4,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 4/98 fully completed; mean final rubric score 61.5/100 after zero-score policy; default effort; one attempt per task, 60-minute budget. Two content-filter blocks excluded from the mean (98 graded attempts); completion shown out of the 100-task suite.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 12,
+      "systemName": "BrowserCode + Claude Opus 5 (default)",
+      "organization": "Anthropic",
+      "scoreDisplay": "4%",
+      "scoreValue": 4,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 4/100 fully completed; mean final rubric score 58.3/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 13,
+      "systemName": "BrowserCode + Grok 4.5 (default)",
+      "organization": "xAI",
+      "scoreDisplay": "4%",
+      "scoreValue": 4,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 4/100 fully completed; mean final rubric score 48.2/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 14,
+      "systemName": "Browser Use Pi + GPT-5.6 Luna (medium)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "3%",
+      "scoreValue": 3,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 3/100 fully completed; mean final rubric score 37.3/100; medium effort; 27 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 15,
+      "systemName": "BrowserCode + GPT-5.6 Terra (default)",
+      "organization": "OpenAI",
+      "scoreDisplay": "2%",
+      "scoreValue": 2,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 2/100 fully completed; mean final rubric score 44.6/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 16,
+      "systemName": "BrowserCode + Claude Sonnet 5 (default)",
+      "organization": "Anthropic",
+      "scoreDisplay": "2%",
+      "scoreValue": 2,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 2/100 fully completed; mean final rubric score 42.3/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 17,
+      "systemName": "BrowserCode + GPT-5.6 Luna (medium)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "1%",
+      "scoreValue": 1,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 1/100 fully completed; mean final rubric score 42.0/100; medium effort; 16 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 18,
+      "systemName": "Browser Use Python (pre-1.0) + GPT-5.6 Luna (xhigh)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "1%",
+      "scoreValue": 1,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 1/100 fully completed; mean final rubric score 33.5/100; xhigh effort; 4 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 19,
+      "systemName": "Browser Use Python (pre-1.0) + GPT-5.6 Luna (high)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "1%",
+      "scoreValue": 1,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 1/100 fully completed; mean final rubric score 33.0/100; high effort; 3 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 20,
+      "systemName": "BrowserCode + GPT-5.6 Luna (low)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "1%",
+      "scoreValue": 1,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 1/100 fully completed; mean final rubric score 29.8/100; low effort; 30 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 21,
+      "systemName": "Browser Use Python (pre-1.0) + GPT-5.6 Luna (low)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 0/100 fully completed; mean final rubric score 30.2/100; low effort; 1 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 22,
+      "systemName": "BrowserCode + GPT-5.6 Luna (none)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 0/100 fully completed; mean final rubric score 29.2/100; none effort; 26 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 23,
+      "systemName": "Browser Use Pi + GPT-5.6 Luna (low)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 0/100 fully completed; mean final rubric score 28.0/100; low effort; 32 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 24,
+      "systemName": "Browser Use Python (pre-1.0) + GPT-5.6 Luna (medium)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 0/100 fully completed; mean final rubric score 27.9/100; medium effort; 5 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 25,
+      "systemName": "Browser Use Pi + GPT-5.6 Luna (none)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 0/100 fully completed; mean final rubric score 25.9/100; none effort; 23 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 26,
+      "systemName": "BrowserCode + GPT-5.4 mini (default)",
+      "organization": "OpenAI",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 0/100 fully completed; mean final rubric score 24.1/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 27,
+      "systemName": "Browser Use Python (pre-1.0) + GPT-5.6 Luna (none)",
+      "organization": "Browser Use / OpenAI",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 harness/effort sweep; 0/100 fully completed; mean final rubric score 15.8/100; none effort; 0 attempts zeroed. 60-minute budget; harnesses supply different evidence to the judge.",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 28,
+      "systemName": "BrowserCode + Gemini 3.1 Pro preview (default)",
+      "organization": "Google",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 0/100 fully completed; mean final rubric score 10.8/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 29,
+      "systemName": "BrowserCode + Gemini 3.8 Flash (high)",
+      "organization": "Google",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 0/100 fully completed; mean final rubric score 10.7/100 after zero-score policy; high effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 30,
+      "systemName": "BrowserCode + Gemini 3.7 Flash (default)",
+      "organization": "Google",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 0/100 fully completed; mean final rubric score 5.8/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    },
+    {
+      "rank": 31,
+      "systemName": "BrowserCode + Gemini Lite (default)",
+      "organization": "Google",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors\u2019 run; 0/100 fully completed; mean final rubric score 1.6/100 after zero-score policy; default effort; one attempt per task, 60-minute budget.",
+      "repoUrl": "https://github.com/browser-use/browsercode",
+      "reportedAt": "2026-10"
+    }
+  ]
+}

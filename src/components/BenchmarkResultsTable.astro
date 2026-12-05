@@ -7,9 +7,10 @@ interface Props {
   scope: BenchmarkScope;
   heading?: string;
   slug?: string;
+  scoreLabel?: string;
 }
 
-const { rows, scope, heading = "Leaderboard", slug = "" } = Astro.props;
+const { rows, scope, heading = "Leaderboard", slug = "", scoreLabel = "Score" } = Astro.props;
 
 const collapseLimit = 12;
 const shouldCollapse = rows.length > collapseLimit;
@@ -64,7 +65,7 @@ function formatReportedDate(reportedAt?: string): string {
           <th class="px-3 py-2 font-semibold">System / Submission</th>
           <th class="px-3 py-2 font-semibold">
             <span class="inline-flex items-center gap-1.5">
-              Score
+              {scoreLabel}
               <span class="score-triangle" aria-hidden="true"></span>
             </span>
           </th>

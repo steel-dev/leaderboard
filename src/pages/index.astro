@@ -105,13 +105,17 @@ const faqSchema = JSON.stringify({
                 <div class="p-4">
                   <p class="m-0 min-h-18 text-xs leading-5 muted">{page.meta.about[0]}</p>
 
+                  {page.meta.cardNote && (
+                    <p class="mb-0 mt-3 text-[0.6875rem] dim">{page.meta.cardNote}</p>
+                  )}
+
                   <table class="mt-7 w-full border-collapse text-xs">
                     <thead class="lb-header text-left text-[0.625rem] uppercase tracking-wide text-(--color-text-dim)">
                       <tr>
                         <th class="py-2 pr-3 font-semibold">Model</th>
                         <th class="py-2 pl-3 text-right font-semibold">
                           <span class="inline-flex items-center gap-1.5">
-                            Score
+                            {page.meta.scoreLabel ?? "Score"}
                             <span class="score-triangle" aria-hidden="true" />
                           </span>
                         </th>

@@ -21,6 +21,8 @@ const DATA_DIR = path.join(process.cwd(), "src", "data");
 // URL slug -> dataKey (JSON top-level key + index.ts export name + filename stem).
 export const BENCHMARK_SLUG_TO_DATA_KEY: Record<string, string> = {
   webvoyager: "webvoyager",
+  odysseys: "odysseys",
+  odysseys2: "odysseys2",
   browsecomp: "browsecomp",
   draco: "draco",
   webarena: "webarena",

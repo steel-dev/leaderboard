@@ -14,6 +14,38 @@ The tables below show the current top entries on each tracked benchmark. Each se
 
 <!-- LEADERBOARDS:START -->
 
+### [Odysseys2](https://leaderboard.steel.dev/leaderboards/odysseys2)
+
+Browser agents · Agent scope · 31 entries tracked
+
+| Rank | System | Organization | Fully completed |
+| ---: | ------ | ------------ | ----- |
+| 1 | BrowserCode + GPT-6 Astra (default) | OpenAI | [47%](https://odysseysbench.com/v2/) |
+| 2 | Browser Use Pi + GPT-5.6 Luna (max) | Browser Use / OpenAI | [22%](https://odysseysbench.com/v2/) |
+| 3 | BrowserCode + Claude Opus 5.5 (high) | Anthropic | [18%](https://odysseysbench.com/v2/) |
+| 4 | BrowserCode + GPT-5.6 Sol (default) | OpenAI | [15%](https://odysseysbench.com/v2/) |
+| 5 | Browser Use Pi + GPT-5.6 Luna (xhigh) | Browser Use / OpenAI | [14%](https://odysseysbench.com/v2/) |
+
+[See all 31 entries →](https://leaderboard.steel.dev/leaderboards/odysseys2)
+
+---
+
+### [Odysseys](https://leaderboard.steel.dev/leaderboards/odysseys)
+
+Browser agents · Agent scope · 44 entries tracked
+
+| Rank | System | Organization | Fully completed |
+| ---: | ------ | ------------ | ----- |
+| 1 | Polar (Claude Opus 4.8) | Polar | [98%](https://polarbrowser.com/benchmarks) |
+| 2 | Skyvern (Claude Opus 5) | Skyvern | [90.5%](https://odysseysbench.com/leaderboard) |
+| 3 | BrowserCode (GPT-5.6 Luna) | Browser-Use | [86%](https://odysseysbench.com/leaderboard) |
+| 4 | Dassi (Gemini 3.8 Flash) | Omnify Labs | [85%](https://github.com/omnify-labs/dassi-evals#odysseys--200-tasks) |
+| 5 | CUAWright (GPT-5.4) | Microsoft Research | [77.5%](https://microsoft.github.io/CUAWright/index.html) |
+
+[See all 44 entries →](https://leaderboard.steel.dev/leaderboards/odysseys)
+
+---
+
 ### [WebVoyager](https://leaderboard.steel.dev/leaderboards/webvoyager)
 
 Browser agents · Agent scope · 22 entries tracked
