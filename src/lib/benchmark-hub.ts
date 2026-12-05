@@ -9,6 +9,8 @@ import {
   mind2web,
   osworld,
   osworld2,
+  odysseys,
+  odysseys2,
   sweBenchVerified,
   tauBench,
   webarena,
@@ -26,6 +28,8 @@ type BenchmarkMap = {
   mind2web: Record<string, BenchmarkResultRow[]>;
   osworld: Record<string, BenchmarkResultRow[]>;
   osworld2: Record<string, BenchmarkResultRow[]>;
+  odysseys: Record<string, BenchmarkResultRow[]>;
+  odysseys2: Record<string, BenchmarkResultRow[]>;
   sweBenchVerified: Record<string, BenchmarkResultRow[]>;
   tauBench: Record<string, BenchmarkResultRow[]>;
   webarena: Record<string, BenchmarkResultRow[]>;
@@ -43,6 +47,8 @@ const benchmarkMap: BenchmarkMap = {
   mind2web,
   osworld,
   osworld2,
+  odysseys,
+  odysseys2,
   sweBenchVerified,
   tauBench,
   webarena,
@@ -57,11 +63,7 @@ export function benchmarkResults(slug: BenchmarkSlug): BenchmarkResultRow[] {
 }
 
 export type BenchmarkCategory =
-  | "browser_agents"
-  | "computer_use"
-  | "research_search"
-  | "coding"
-  | "model_eval";
+  "browser_agents" | "computer_use" | "research_search" | "coding" | "model_eval";
 
 export type BenchmarkScope = "agent" | "model" | "mixed";
 
@@ -75,6 +77,8 @@ export interface BenchmarkPageMeta {
   slug: string;
   name: string;
   description: string;
+  scoreLabel?: string;
+  cardNote?: string;
   seoTitle?: string;
   seoDescription?: string;
   seoName?: string;
@@ -173,6 +177,130 @@ export function renderBenchmarkDescription(meta: BenchmarkPageMeta): string {
 }
 
 export const benchmarkPages: BenchmarkPageData[] = [
+  {
+    meta: {
+      slug: "odysseys2",
+      cardNote: "100 tasks · new tasks and judge · author-reported results",
+      name: "Odysseys2",
+      description:
+        "Odysseys2 leaderboard for long browser workflows on 100 live-web tasks, ranked by fully completed tasks, with rubric scores and evaluation caveats.",
+      categoryLabel: "Browser Agent",
+      category: "browser_agents",
+      scope: "agent",
+      scoreLabel: "Fully completed",
+      about: [
+        "Odysseys2 tests sustained browser work on 100 live-web tasks constructed from Browser Use’s user request distribution. CMU and Browser Use released it in October 2026; tasks ask agents to research, verify findings, and produce usable files.",
+        "Each row describes an evaluated model, harness, and reasoning effort. BrowserCode, Browser Use Pi, and the pre-1.0 Python library expose different tools and provide different evidence to the evaluator.",
+        "Odysseys and Odysseys2 have different tasks and judges. Their percentages belong on separate leaderboards.",
+      ],
+      methodology: [
+        "The ranking metric is the percentage of the full task suite completed with every rubric requirement met. Rubric scores in row notes measure partial completion and do not mean task success. Equal completion rates are ordered by mean final rubric score.",
+        "GPT-5.6 Luna at xhigh effort grades action histories, screenshots, and extracted output-file contents together. It assigns zero to attempts flagged for suspected fabrication or reward hacking; the flag is a model judgment.",
+        "Main comparison: one attempt per task, a 60-minute budget, BrowserCode, default effort unless the row says otherwise. The harness sweep adds the other published effort settings and harnesses; repeated runs and best-of-eight aggregates are not separate ranked systems.",
+        "Fable 5 has 98 graded attempts because two content-filter blocks were excluded from its mean. We retain four fully completed tasks out of the full 100-task suite. Author summaries provide aggregate-only evidence for some setups.",
+      ],
+      taskExamples: [
+        {
+          quote: "Count authors on a set of arXiv papers",
+          sourceLabel: "Odysseys2 task title (full instructions and rubric in release)",
+          sourceUrl: "https://odysseysbench.com/v2/",
+        },
+        {
+          quote: "Compare current Mississauga rentals",
+          sourceLabel: "Odysseys2 task title (full instructions and rubric in release)",
+          sourceUrl: "https://odysseysbench.com/v2/",
+        },
+      ],
+      importantNotes: [
+        "Author-reported scores; the human-review pilot was too small to establish the new judge’s overall accuracy. A stricter judge alone does not establish a more accurate judge.",
+        "Live websites change with run date, location, access failures, and browser infrastructure. Results measure complete systems rather than isolated model capability.",
+        "Browser Use Benchmark v2/v2.1 is a separate suite and is not Odysseys2. Scores from it and scores using the original judge on Odysseys2 tasks are excluded.",
+      ],
+      links: [
+        {
+          label: "Odysseys2 release and methodology",
+          url: "https://odysseysbench.com/v2/",
+        },
+        {
+          label: "Benchmark repository",
+          url: "https://github.com/ljang0/odysseys2-benchmark",
+        },
+        {
+          label: "Original paper",
+          url: "https://arxiv.org/abs/2604.24964",
+        },
+      ],
+      relatedBenchmarks: ["odysseys", "webvoyager", "online-mind2web", "webarena"],
+      lastUpdated: "2026-12-05",
+      customFaqs: [
+        {
+          q: "How are Odysseys and Odysseys2 different?",
+          a: "Odysseys has 200 tasks and a screenshot/action per-item judge. Odysseys2 has 100 new tasks and a judge that also examines delivered files and applies a zero-score policy for suspected fabrication. Compare results within the same version and judge.",
+        },
+      ],
+    },
+    results: benchmarkResults("odysseys2") ?? [],
+  },
+  {
+    meta: {
+      slug: "odysseys",
+      cardNote: "200 tasks · original suite · budgets and judges vary",
+      name: "Odysseys",
+      description:
+        "Odysseys leaderboard for long browser workflows on 200 live-web tasks, ranked by fully completed tasks, with rubric scores and evaluation caveats.",
+      categoryLabel: "Browser Agent",
+      category: "browser_agents",
+      scope: "agent",
+      scoreLabel: "Fully completed",
+      about: [
+        "Odysseys tests browser agents on 200 long workflows across live websites. CMU released it in April 2026, combining browsing-history-based tasks with author-written and generated tasks.",
+        "The suite includes 45 easy, 46 medium, and 109 hard tasks. Its browsing-history collection involved 248 participants; the final suite contains 90 composed tasks, 30 author-written tasks, and 80 generated hard tasks.",
+        "Odysseys and Odysseys2 have different tasks and judges. Their percentages belong on separate leaderboards.",
+      ],
+      methodology: [
+        "The ranking metric is Perfect: the percentage of tasks with every rubric item satisfied. Rubric averages measure partial progress; the official leaderboard micro-averages task/rubric pairs, while some submissions report per-task averages. Row notes distinguish them.",
+        "The original per-rubric judge, Gemini 3.1 Flash Lite, checks action histories and screenshots one item at a time. An item passes if any step satisfies it. The judge does not inspect delivered file contents.",
+        "The paper’s screenshot/action baseline uses OSWorld, a 100-step budget, and maximum reasoning effort. Later terminal, hybrid, and multi-agent submissions vary their budgets and step definitions; source-linked notes record those differences.",
+        "Author leaderboard submissions and public self-reported runs appear together. Polar uses sampled rubrics for 17 tasks; Aside reports 1,182 graded rubric items rather than the canonical 1,225; Dassi’s uncapped result differs from its 100-step regrade.",
+      ],
+      taskExamples: [
+        {
+          quote: "go to Hulu and open the actual show page for The Pitt",
+          sourceLabel:
+            "Odysseys dataset, watchlist task (excerpt; the full task also covers Wikipedia and Memory Alpha)",
+          sourceUrl: "https://github.com/ljang0/Odysseys/blob/main/data/odysseys.json",
+        },
+      ],
+      importantNotes: [
+        "These rows are not directly comparable under a shared execution protocol. Read the run budgets and grading exceptions before interpreting rank gaps; self-reported runs have not necessarily received benchmark-maintainer verification.",
+        "Live websites change with run date, location, access failures, and browser infrastructure. Results measure complete systems rather than isolated model capability.",
+        "Ai2 Table 6 rows use a Browser Use harness and update stale dates in time-sensitive tasks. Qwen3.5 models in that evaluation are distinct from the original Qwen-3.5-VL submissions. Training-stage ablations are excluded. UI-Venus-2 Table 3 adds author-evaluated models; Spine-Branch Table 1 reports three-run means with a modified joint-rubric judge, so those rows are directional comparisons.",
+      ],
+      links: [
+        {
+          label: "Official Odysseys leaderboard",
+          url: "https://odysseysbench.com/leaderboard",
+        },
+        {
+          label: "Benchmark repository",
+          url: "https://github.com/ljang0/Odysseys",
+        },
+        {
+          label: "Original paper",
+          url: "https://arxiv.org/abs/2604.24964",
+        },
+      ],
+      relatedBenchmarks: ["odysseys2", "webvoyager", "online-mind2web", "webarena"],
+      lastUpdated: "2026-12-05",
+      customFaqs: [
+        {
+          q: "How are Odysseys and Odysseys2 different?",
+          a: "Odysseys has 200 tasks and a screenshot/action per-item judge. Odysseys2 has 100 new tasks and a judge that also examines delivered files and applies a zero-score policy for suspected fabrication. Compare results within the same version and judge.",
+        },
+      ],
+    },
+    results: benchmarkResults("odysseys") ?? [],
+  },
   {
     meta: {
       slug: "webvoyager",
@@ -1175,7 +1303,7 @@ export function generateBenchmarkFaq(
 export const homeFaqs: BenchmarkFaqItem[] = [
   {
     q: "How should I choose a benchmark for my use case?",
-    a: "Start from deployment context: browser workflow automation usually maps to WebVoyager or WebArena, desktop automation maps to OSWorld, deep research maps to BrowseComp, and code-fixing reliability maps to SWE-bench Verified.",
+    a: "Start from deployment context: browser workflow automation usually maps to WebVoyager or WebArena, extended multi-site workflows to Odysseys2, desktop automation maps to OSWorld, deep research maps to BrowseComp, and code-fixing reliability maps to SWE-bench Verified.",
   },
   {
     q: "Are scores comparable across different benchmarks?",
@@ -1232,6 +1360,7 @@ export function renderBenchmarkMarkdown(
   }
   lines.push(`Category: ${benchmarkCategoryLabels[page.meta.category]}`);
   lines.push(`Scope: ${page.meta.scope}`);
+  if (page.meta.scoreLabel) lines.push(`Ranking metric: ${page.meta.scoreLabel}`);
   lines.push(`Last updated: ${page.meta.lastUpdated}`);
   lines.push("");
 

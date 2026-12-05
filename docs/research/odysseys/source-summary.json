@@ -1,0 +1,333 @@
+{
+  "checkedAt": "2026-12-05",
+  "odysseys": {
+    "sourceUrl": "https://odysseysbench.com/js/data.js",
+    "entries": [
+      {
+        "model": "MolmoWeb2 27B",
+        "org": "Ai2",
+        "agent": "cua",
+        "avg": 73.3,
+        "perfect": 46,
+        "avg_steps": 61.29
+      },
+      {
+        "model": "Skyvern (Claude Opus 5)",
+        "org": "Skyvern",
+        "agent": "hybrid",
+        "avg": 98.12,
+        "perfect": 90.5,
+        "avg_steps": 65.38
+      },
+      {
+        "model": "Claude Opus 4.6",
+        "org": "Anthropic",
+        "agent": "cua",
+        "avg": 68.9,
+        "perfect": 44.5,
+        "avg_steps": 81.3
+      },
+      {
+        "model": "BrowserCode (GPT-5.6 Luna)",
+        "org": "Browser-Use",
+        "agent": "terminal",
+        "avg": 96.8,
+        "perfect": 86,
+        "avg_steps": 124.2
+      },
+      {
+        "model": "Gemini 3.5 Flash",
+        "org": "Google Deepmind",
+        "agent": "cua",
+        "avg": 64.65,
+        "perfect": 48,
+        "avg_steps": 80.61
+      },
+      {
+        "model": "WebWright (GPT-5.4)",
+        "org": "Microsoft Research",
+        "agent": "terminal",
+        "avg": 79.1,
+        "perfect": 60.1,
+        "avg_steps": 76.1
+      },
+      {
+        "model": "BrowserCode (Opus 4.7)",
+        "org": "Browser-Use",
+        "agent": "terminal",
+        "avg": 87.4,
+        "perfect": 65,
+        "avg_steps": 52.4
+      },
+      {
+        "model": "GPT-5.4",
+        "org": "OpenAI",
+        "agent": "cua",
+        "avg": 55.4,
+        "perfect": 33.5,
+        "avg_steps": 64.4
+      },
+      {
+        "model": "Claude Sonnet 4.6",
+        "org": "Anthropic",
+        "agent": "cua",
+        "avg": 49.8,
+        "perfect": 31,
+        "avg_steps": 80.4
+      },
+      {
+        "model": "GPT-5.4 Mini",
+        "org": "OpenAI",
+        "agent": "cua",
+        "avg": 38.4,
+        "perfect": 10.5,
+        "avg_steps": 41.7
+      },
+      {
+        "model": "Qwen-3.5-VL-9B",
+        "org": "Alibaba",
+        "agent": "cua",
+        "avg": 42.6,
+        "perfect": 13.5,
+        "avg_steps": 78.3
+      },
+      {
+        "model": "Qwen-3.5-VL-4B",
+        "org": "Alibaba",
+        "agent": "cua",
+        "avg": 42.9,
+        "perfect": 10.7,
+        "avg_steps": 86.4
+      },
+      {
+        "model": "Qwen-3.5-VL-35B-A3B",
+        "org": "Alibaba",
+        "agent": "cua",
+        "avg": 28.5,
+        "perfect": 6.5,
+        "avg_steps": 86.1
+      },
+      {
+        "model": "UI-TARS-1.5-7B",
+        "org": "ByteDance",
+        "agent": "cua",
+        "avg": 10,
+        "perfect": 1,
+        "avg_steps": 76.6
+      },
+      {
+        "model": "MACU (Qwen-3.6-27B)",
+        "org": "CMU",
+        "agent": "macua",
+        "avg": 58.45,
+        "perfect": 37,
+        "avg_steps": 191.62
+      }
+    ]
+  },
+  "odysseys2": {
+    "sourceUrl": "https://odysseysbench.com/v2/data.js",
+    "fieldColumns": [
+      "model",
+      "effort",
+      "provider",
+      "mean",
+      "ciLow",
+      "ciHigh",
+      "perfect",
+      "cost",
+      "group",
+      "minutes",
+      "scored"
+    ],
+    "field": [
+      ["Astra", "default", "openai", 84.6, 80.2, 88.6, 47, 8.16, "P", 28.3, 100],
+      ["Opus 5.5", "high", "anthropic", 71.2, 65.4, 76.5, 18, 6.22, "K", 25.3, 100],
+      ["Grok 4.7", "high", "xai", 68.2, 63, 73.2, 13, 6.3, "K", 23.8, 100],
+      ["Sol", "default", "openai", 62, 55.8, 67.7, 15, 2.21, "P", 12.4, 100],
+      ["Fable 5", "default", "anthropic", 61.5, 56.8, 66.1, 4, 10.3, "P", 23.7, 98],
+      ["GPT-5.6 Luna", "high", "openai", 59.7, 53.7, 65.5, 8, 0.35, "K", 13, 100],
+      ["Opus 5", "default", "anthropic", 58.3, 52.5, 63.7, 4, 8.47, "P", 34.9, 100],
+      ["Grok 4.5", "default", "xai", 48.2, 42.2, 54.2, 4, 1.57, "P", 19.8, 100],
+      ["Terra", "default", "openai", 44.6, 39.3, 49.9, 2, 0.53, "P", 5.2, 100],
+      ["Sonnet 5", "default", "anthropic", 42.3, 36.7, 47.6, 2, 4.8, "P", 27.7, 100],
+      ["GPT-5.4 mini", "default", "openai", 24.1, 19.2, 29.3, 0, 0.86, "P", 12, 100],
+      ["Gemini 3.1 Pro preview", "default", "google", 10.8, 7, 15.1, 0, 1.23, "P", 11.1, 100],
+      ["Gemini 3.8 Flash", "high", "google", 10.7, 6.8, 15.2, 0, 2.48, "K", 14.7, 100],
+      ["Gemini 3.7 Flash", "default", "google", 5.8, 2.7, 9.4, 0, 1.42, "P", 10.4, 100],
+      ["Gemini Lite", "default", "google", 1.6, 0.2, 3.5, 0, 0.27, "P", 4.1, 100]
+    ],
+    "sweep": [
+      {
+        "h": "Python",
+        "e": "none",
+        "mean": 15.779,
+        "raw": 15.779,
+        "perfect": 0,
+        "scored": 100,
+        "zeroed": 0,
+        "min": 0.17
+      },
+      {
+        "h": "Python",
+        "e": "low",
+        "mean": 30.174,
+        "raw": 30.619,
+        "perfect": 0,
+        "scored": 100,
+        "zeroed": 1,
+        "min": 1.73
+      },
+      {
+        "h": "Python",
+        "e": "medium",
+        "mean": 27.91,
+        "raw": 29.21,
+        "perfect": 0,
+        "scored": 100,
+        "zeroed": 5,
+        "min": 2.72
+      },
+      {
+        "h": "Python",
+        "e": "high",
+        "mean": 32.961,
+        "raw": 34.395,
+        "perfect": 1,
+        "scored": 100,
+        "zeroed": 3,
+        "min": 10.53
+      },
+      {
+        "h": "Python",
+        "e": "xhigh",
+        "mean": 33.481,
+        "raw": 34.315,
+        "perfect": 1,
+        "scored": 100,
+        "zeroed": 4,
+        "min": 29.79
+      },
+      {
+        "h": "BrowserCode",
+        "e": "none",
+        "mean": 29.182,
+        "raw": 36.767,
+        "perfect": 0,
+        "scored": 100,
+        "zeroed": 26,
+        "min": 4.29
+      },
+      {
+        "h": "BrowserCode",
+        "e": "low",
+        "mean": 29.835,
+        "raw": 39.979,
+        "perfect": 1,
+        "scored": 100,
+        "zeroed": 30,
+        "min": 2.29
+      },
+      {
+        "h": "BrowserCode",
+        "e": "medium",
+        "mean": 42.012,
+        "raw": 48.983,
+        "perfect": 1,
+        "scored": 100,
+        "zeroed": 16,
+        "min": 5.24
+      },
+      {
+        "h": "BrowserCode",
+        "e": "high",
+        "mean": 59.723,
+        "raw": 65.047,
+        "perfect": 8,
+        "scored": 100,
+        "zeroed": 8,
+        "min": 13.01
+      },
+      {
+        "h": "BrowserCode",
+        "e": "xhigh",
+        "mean": 61.615,
+        "raw": 66.786,
+        "perfect": 11,
+        "scored": 100,
+        "zeroed": 9,
+        "min": 20.05
+      },
+      {
+        "h": "BrowserCode",
+        "e": "max",
+        "mean": 62.982,
+        "raw": 66.815,
+        "perfect": 11,
+        "scored": 100,
+        "zeroed": 6,
+        "min": 25.64
+      },
+      {
+        "h": "Pi",
+        "e": "none",
+        "mean": 25.904,
+        "raw": 31.278,
+        "perfect": 0,
+        "scored": 100,
+        "zeroed": 23,
+        "min": 1.33
+      },
+      {
+        "h": "Pi",
+        "e": "low",
+        "mean": 28.016,
+        "raw": 36.446,
+        "perfect": 0,
+        "scored": 100,
+        "zeroed": 32,
+        "min": 1.29
+      },
+      {
+        "h": "Pi",
+        "e": "medium",
+        "mean": 37.292,
+        "raw": 45.904,
+        "perfect": 3,
+        "scored": 100,
+        "zeroed": 27,
+        "min": 3.46
+      },
+      {
+        "h": "Pi",
+        "e": "high",
+        "mean": 59.177,
+        "raw": 66.536,
+        "perfect": 8,
+        "scored": 100,
+        "zeroed": 13,
+        "min": 9.95
+      },
+      {
+        "h": "Pi",
+        "e": "xhigh",
+        "mean": 68.621,
+        "raw": 72.71,
+        "perfect": 14,
+        "scored": 100,
+        "zeroed": 7,
+        "min": 15.77
+      },
+      {
+        "h": "Pi",
+        "e": "max",
+        "mean": 71.882,
+        "raw": 75.171,
+        "perfect": 22,
+        "scored": 100,
+        "zeroed": 4,
+        "min": 23.06
+      }
+    ]
+  }
+}

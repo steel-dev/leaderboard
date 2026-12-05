@@ -1,0 +1,421 @@
+{
+  "odysseys": [
+    {
+      "rank": 1,
+      "systemName": "Polar (Claude Opus 4.8)",
+      "organization": "Polar",
+      "scoreDisplay": "98%",
+      "scoreValue": 98,
+      "sourceUrl": "https://polarbrowser.com/benchmarks",
+      "notesShort": "Self-reported July 2026 run; 196/200 perfect; task-average rubric score 99.6%; high effort, no step cap, parallel agents. 17 tasks graded on sampled rubrics; one continuation. Gemini 3.1 Flash Lite Preview judge.",
+      "repoUrl": "https://github.com/recursive-hq/polar-evals",
+      "reportedAt": "2026-11-24"
+    },
+    {
+      "rank": 2,
+      "systemName": "Skyvern (Claude Opus 5)",
+      "organization": "Skyvern",
+      "scoreDisplay": "90.5%",
+      "scoreValue": 90.5,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; hybrid agent. Rubric average 98.12%; mean 65.38 steps. xhigh effort; 100-step budget; official per-rubric judge over 200 trajectories."
+    },
+    {
+      "rank": 3,
+      "systemName": "BrowserCode (GPT-5.6 Luna)",
+      "organization": "Browser-Use",
+      "scoreDisplay": "86%",
+      "scoreValue": 86,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; terminal agent. Rubric average 96.8%; mean 124.2 steps. xhigh effort; all 200 tasks; mean of three judge passes; code turns can contain multiple browser actions."
+    },
+    {
+      "rank": 4,
+      "systemName": "Dassi (Gemini 3.8 Flash)",
+      "organization": "Omnify Labs",
+      "scoreDisplay": "85%",
+      "scoreValue": 85,
+      "sourceUrl": "https://github.com/omnify-labs/dassi-evals#odysseys--200-tasks",
+      "notesShort": "Self-reported official-scorer regrade; 170/200 perfect; rubric pass rate 93.2%; 30-minute limit, no step cap. At 100 steps: 75.0% perfect; at 200: 84.5%. Excludes the earlier custom-judge 91.5% claim.",
+      "repoUrl": "https://github.com/omnify-labs/dassi-evals"
+    },
+    {
+      "rank": 5,
+      "systemName": "CUAWright (GPT-5.4)",
+      "organization": "Microsoft Research",
+      "scoreDisplay": "77.5%",
+      "scoreValue": 77.5,
+      "sourceUrl": "https://microsoft.github.io/CUAWright/index.html",
+      "notesShort": "Author-reported Odysseys success rate; terminal/code browser agent. Updated CUAWright run, distinct from the earlier WebWright 60.1% result; source does not detail its rubric average or run budget.",
+      "repoUrl": "https://github.com/microsoft/CUAWright"
+    },
+    {
+      "rank": 6,
+      "systemName": "Aside (GPT-5.5)",
+      "organization": "Aside",
+      "scoreDisplay": "75.5%",
+      "scoreValue": 75.5,
+      "sourceUrl": "https://github.com/at-inc/aside-benchmarks#odysseys",
+      "notesShort": "Self-reported; 151/200 perfect; task-average rubric score 86.5%; 1,050/1,182 rubric items passed (canonical suite has 1,225). Codex high effort, fast mode, 200-step budget; Gemini 3.1 Flash Lite judge.",
+      "repoUrl": "https://github.com/at-inc/aside-benchmarks"
+    },
+    {
+      "rank": 7,
+      "systemName": "Spine-Branch + Qwen3.7-Plus (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "67%",
+      "scoreValue": 67,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 86%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. Claude Opus 4.8 manager; up to six parallel workers, 60 steps each.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 8,
+      "systemName": "UI-Venus-2-27B",
+      "organization": "inclusionAI",
+      "scoreDisplay": "66.3%",
+      "scoreValue": 66.3,
+      "sourceUrl": "https://arxiv.org/html/2609.00028",
+      "notesShort": "UI-Venus-2 report, Table 3; 200 live-web tasks, original Gemini 3.1 Flash Lite Preview per-item judge; rubric average 80.4%. Author-evaluated setup; run date and browser environment can change results.",
+      "repoUrl": "https://github.com/inclusionAI/UI-Venus",
+      "reportedAt": "2026-09"
+    },
+    {
+      "rank": 9,
+      "systemName": "BrowserCode (Opus 4.7)",
+      "organization": "Browser-Use",
+      "scoreDisplay": "65%",
+      "scoreValue": 65,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; terminal agent. Rubric average 87.4%; mean 52.4 steps. All 200 tasks; screenshot evidence policy; code turns can contain multiple actions."
+    },
+    {
+      "rank": 10,
+      "systemName": "GPT-6 Astra (authors’ September run)",
+      "organization": "OpenAI",
+      "scoreDisplay": "64.5%",
+      "scoreValue": 64.5,
+      "sourceUrl": "https://odysseysbench.com/v2/",
+      "notesShort": "Authors’ September 2026 run on the original 200 tasks with the original judge: 129/200 perfect. This is not the 100-task Odysseys2 result.",
+      "reportedAt": "2026-09"
+    },
+    {
+      "rank": 11,
+      "systemName": "Spine-Branch + GPT-5.4 Mini (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "64.5%",
+      "scoreValue": 64.5,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 75.3%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. Claude Opus 4.8 manager; up to six parallel workers, 60 steps each.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 12,
+      "systemName": "UI-Venus-2-9B",
+      "organization": "inclusionAI",
+      "scoreDisplay": "62%",
+      "scoreValue": 62,
+      "sourceUrl": "https://arxiv.org/html/2609.00028",
+      "notesShort": "UI-Venus-2 report, Table 3; 200 live-web tasks, original Gemini 3.1 Flash Lite Preview per-item judge; rubric average 77.3%. Author-evaluated setup; run date and browser environment can change results.",
+      "repoUrl": "https://github.com/inclusionAI/UI-Venus",
+      "reportedAt": "2026-09"
+    },
+    {
+      "rank": 13,
+      "systemName": "WebWright (GPT-5.4)",
+      "organization": "Microsoft Research",
+      "scoreDisplay": "60.1%",
+      "scoreValue": 60.1,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; terminal agent. Rubric average 79.1%; mean 76.1 steps. "
+    },
+    {
+      "rank": 14,
+      "systemName": "MACU + GPT-5.4 Mini (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "58.5%",
+      "scoreValue": 58.5,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 70.6%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. Claude Opus 4.8 manager; up to six parallel workers, 60 steps each.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 15,
+      "systemName": "Single-Agent + Qwen3.7-Plus (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "55%",
+      "scoreValue": 55,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 74%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. 100-step single-agent budget.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 16,
+      "systemName": "MACU + Qwen3.7-Plus (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "50.5%",
+      "scoreValue": 50.5,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 73.2%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. Claude Opus 4.8 manager; up to six parallel workers, 60 steps each.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 17,
+      "systemName": "Gemini 3.5 Flash",
+      "organization": "Google Deepmind",
+      "scoreDisplay": "48%",
+      "scoreValue": 48,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 64.65%; mean 80.61 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 18,
+      "systemName": "MolmoWeb2 27B",
+      "organization": "Ai2",
+      "scoreDisplay": "46%",
+      "scoreValue": 46,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 73.3%; mean 61.29 steps. 92/200 perfect; accepted after trajectory review and independent rejudging; 100-step maximum."
+    },
+    {
+      "rank": 19,
+      "systemName": "Claude Opus 4.6",
+      "organization": "Anthropic",
+      "scoreDisplay": "44.5%",
+      "scoreValue": 44.5,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 68.9%; mean 81.3 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 20,
+      "systemName": "Spine-Branch + Qwen3.6-27B (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "44%",
+      "scoreValue": 44,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 66.6%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. Claude Opus 4.8 manager; up to six parallel workers, 60 steps each.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 21,
+      "systemName": "Fara1.5-27B (Ai2 evaluation)",
+      "organization": "Microsoft Research",
+      "scoreDisplay": "43.2%",
+      "scoreValue": 43.2,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 74.9%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 22,
+      "systemName": "Single-Agent + GPT-5.4 Mini (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "42%",
+      "scoreValue": 42,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 58%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. 100-step single-agent budget.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 23,
+      "systemName": "GLM-5.3-Flash (Ai2 evaluation)",
+      "organization": "Z.ai",
+      "scoreDisplay": "39.2%",
+      "scoreValue": 39.2,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 74.4%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 24,
+      "systemName": "MolmoWeb2-9B (RL) (Ai2 evaluation)",
+      "organization": "Ai2",
+      "scoreDisplay": "38.5%",
+      "scoreValue": 38.5,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 63.2%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 25,
+      "systemName": "MACU (Qwen-3.6-27B)",
+      "organization": "CMU",
+      "scoreDisplay": "37%",
+      "scoreValue": 37,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; macua agent. Rubric average 58.45%; mean 191.62 steps. Multi-agent CUA; 74/200 perfect; step unit differs from single-agent runs."
+    },
+    {
+      "rank": 26,
+      "systemName": "GPT-5.4",
+      "organization": "OpenAI",
+      "scoreDisplay": "33.5%",
+      "scoreValue": 33.5,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 55.4%; mean 64.4 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 27,
+      "systemName": "Claude Sonnet 4.6",
+      "organization": "Anthropic",
+      "scoreDisplay": "31%",
+      "scoreValue": 31,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 49.8%; mean 80.4 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 28,
+      "systemName": "MolmoWeb2-4B (RL) (Ai2 evaluation)",
+      "organization": "Ai2",
+      "scoreDisplay": "30.5%",
+      "scoreValue": 30.5,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 55.3%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 29,
+      "systemName": "Seed-2.0-Pro (UI-Venus evaluation)",
+      "organization": "ByteDance",
+      "scoreDisplay": "30.1%",
+      "scoreValue": 30.1,
+      "sourceUrl": "https://arxiv.org/html/2609.00028",
+      "notesShort": "UI-Venus-2 report, Table 3; 200 live-web tasks, original Gemini 3.1 Flash Lite Preview per-item judge; rubric average 60.2%. Author-evaluated setup; run date and browser environment can change results.",
+      "reportedAt": "2026-09"
+    },
+    {
+      "rank": 30,
+      "systemName": "Fara1.5-9B (Ai2 evaluation)",
+      "organization": "Microsoft Research",
+      "scoreDisplay": "28.5%",
+      "scoreValue": 28.5,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 65%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 31,
+      "systemName": "MACU + Qwen3.6-27B (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "28.5%",
+      "scoreValue": 28.5,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 53.9%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. Claude Opus 4.8 manager; up to six parallel workers, 60 steps each.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 32,
+      "systemName": "Fara1.5-4B (Ai2 evaluation)",
+      "organization": "Microsoft Research",
+      "scoreDisplay": "24.7%",
+      "scoreValue": 24.7,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 54.1%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 33,
+      "systemName": "Single-Agent + Qwen3.6-27B (Spine-Branch study)",
+      "organization": "Scale AI et al.",
+      "scoreDisplay": "24%",
+      "scoreValue": 24,
+      "sourceUrl": "https://arxiv.org/html/2608.22077",
+      "notesShort": "Author-reported mean over three runs on 200 tasks (Table 1); rubric average 46.7%. Modified Gemini 3.1 Flash Lite judge grades all rubrics jointly from up to 200 screenshots, unlike the original per-item procedure. 100-step single-agent budget.",
+      "reportedAt": "2026-08"
+    },
+    {
+      "rank": 34,
+      "systemName": "Qwen3.6-27B (UI-Venus evaluation)",
+      "organization": "Alibaba",
+      "scoreDisplay": "18.5%",
+      "scoreValue": 18.5,
+      "sourceUrl": "https://arxiv.org/html/2609.00028",
+      "notesShort": "UI-Venus-2 report, Table 3; 200 live-web tasks, original Gemini 3.1 Flash Lite Preview per-item judge; rubric average 39.5%. Author-evaluated setup; run date and browser environment can change results.",
+      "reportedAt": "2026-09"
+    },
+    {
+      "rank": 35,
+      "systemName": "Qwen-3.5-VL-9B",
+      "organization": "Alibaba",
+      "scoreDisplay": "13.5%",
+      "scoreValue": 13.5,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 42.6%; mean 78.3 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 36,
+      "systemName": "Qwen-3.5-VL-4B",
+      "organization": "Alibaba",
+      "scoreDisplay": "10.7%",
+      "scoreValue": 10.7,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 42.9%; mean 86.4 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 37,
+      "systemName": "GPT-5.4 Mini",
+      "organization": "OpenAI",
+      "scoreDisplay": "10.5%",
+      "scoreValue": 10.5,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 38.4%; mean 41.7 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 38,
+      "systemName": "OpenWebRL-8B (Ai2 evaluation)",
+      "organization": "OpenWebRL",
+      "scoreDisplay": "9.8%",
+      "scoreValue": 9.8,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 25.1%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 39,
+      "systemName": "Qwen3.5-27B (Ai2 evaluation)",
+      "organization": "Alibaba",
+      "scoreDisplay": "6.7%",
+      "scoreValue": 6.7,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 16.7%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 40,
+      "systemName": "Qwen-3.5-VL-35B-A3B",
+      "organization": "Alibaba",
+      "scoreDisplay": "6.5%",
+      "scoreValue": 6.5,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 28.5%; mean 86.1 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 41,
+      "systemName": "Qwen3.5-9B (Ai2 evaluation)",
+      "organization": "Alibaba",
+      "scoreDisplay": "3.7%",
+      "scoreValue": 3.7,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 16.4%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 42,
+      "systemName": "MolmoWeb-8B (Ai2 evaluation)",
+      "organization": "Ai2",
+      "scoreDisplay": "1.2%",
+      "scoreValue": 1.2,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 9.8%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    },
+    {
+      "rank": 43,
+      "systemName": "UI-TARS-1.5-7B",
+      "organization": "ByteDance",
+      "scoreDisplay": "1%",
+      "scoreValue": 1,
+      "sourceUrl": "https://odysseysbench.com/leaderboard",
+      "notesShort": "Official leaderboard; cua agent. Rubric average 10%; mean 76.6 steps. Screenshot/action setup; see source for submission details."
+    },
+    {
+      "rank": 44,
+      "systemName": "Qwen3.5-4B (Ai2 evaluation)",
+      "organization": "Alibaba",
+      "scoreDisplay": "0%",
+      "scoreValue": 0,
+      "sourceUrl": "https://allenai.org/papers/molmoweb2",
+      "notesShort": "Ai2 MolmoWeb2 paper, Table 6; rubric average 3.3%; Browser Use harness, 100-step limit. Authors update stale dates in time-sensitive tasks. Distinct from original Qwen-VL benchmark submissions."
+    }
+  ]
+}
