@@ -14,3 +14,8 @@ export { default as webarena } from "./webarena.json" with { type: "json" };
 export { default as webvoyager } from "./webvoyager.json" with { type: "json" };
 export { default as odysseys } from "./odysseys.json" with { type: "json" };
 export { default as odysseys2 } from "./odysseys2.json" with { type: "json" };
+export { default as osworld21Offline } from "./osworld21Offline.json" with { type: "json" };
+export { default as wandrOffline } from "./wandrOffline.json" with { type: "json" };
+export { default as terminalBenchScience } from "./terminalBenchScience.json" with { type: "json" };
+export { default as agentsLastExam } from "./agentsLastExam.json" with { type: "json" };
+export { default as agentsLastExamFable52 } from "./agentsLastExamFable52.json" with { type: "json" };

@@ -1,0 +1,78 @@
+{
+  "terminalBenchScience": [
+    {
+      "rank": 1,
+      "systemName": "Claude Mythos 5.2 (Anthropic run)",
+      "organization": "Anthropic",
+      "scoreDisplay": "75.3%",
+      "scoreValue": 75.3,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212",
+      "notesShort": "Safeguards disabled; Claude Code --bare at max effort, no internet, 70 tasks and 10 trials per task; self-reported mean resolution rate.",
+      "isNew": true,
+      "reportedAt": "2026-11-09"
+    },
+    {
+      "rank": 2,
+      "systemName": "Claude Fable 5.2 (Anthropic run)",
+      "organization": "Anthropic",
+      "scoreDisplay": "74.6%",
+      "scoreValue": 74.6,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212",
+      "notesShort": "Safeguards enabled with fallback affecting 4.1% of trials; Claude Code --bare at max effort, no internet, 70 tasks and 10 trials per task; self-reported mean resolution rate.",
+      "isNew": true,
+      "reportedAt": "2026-11-09"
+    },
+    {
+      "rank": 3,
+      "systemName": "GPT-6 Astra (benchmark-author run)",
+      "organization": "OpenAI",
+      "scoreDisplay": "68.1%",
+      "scoreValue": 68.1,
+      "sourceUrl": "https://www.terminal-bench-science.ai/",
+      "notesShort": "Official benchmark leaderboard, Codex harness at max effort on the 70-task 0.1 suite; reported uncertainty \u00b13.2 percentage points.",
+      "isNew": true
+    },
+    {
+      "rank": 4,
+      "systemName": "Claude Opus 5.5 (benchmark-author run)",
+      "organization": "Anthropic",
+      "scoreDisplay": "63.3%",
+      "scoreValue": 63.3,
+      "sourceUrl": "https://www.terminal-bench-science.ai/",
+      "notesShort": "Official benchmark leaderboard, Claude Code at max effort on the 70-task 0.1 suite; reported uncertainty \u00b13.3 percentage points.",
+      "isNew": true
+    },
+    {
+      "rank": 5,
+      "systemName": "Claude Opus 5.5 (Anthropic run)",
+      "organization": "Anthropic",
+      "scoreDisplay": "58.7%",
+      "scoreValue": 58.7,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212",
+      "notesShort": "Anthropic system-card evaluation over 70 tasks, averaged over 10 trials per task; differs from the benchmark authors\u2019 63.3% run.",
+      "isNew": true,
+      "reportedAt": "2026-11-09"
+    },
+    {
+      "rank": 6,
+      "systemName": "Claude Fable 5.1 (Anthropic run)",
+      "organization": "Anthropic",
+      "scoreDisplay": "52.6%",
+      "scoreValue": 52.6,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212",
+      "notesShort": "Anthropic system-card evaluation over 70 tasks, averaged over 10 trials per task; differs from the benchmark authors\u2019 40.0% run.",
+      "isNew": true,
+      "reportedAt": "2026-11-09"
+    },
+    {
+      "rank": 7,
+      "systemName": "Claude Fable 5.1 (benchmark-author run)",
+      "organization": "Anthropic",
+      "scoreDisplay": "40.0%",
+      "scoreValue": 40.0,
+      "sourceUrl": "https://www.terminal-bench-science.ai/",
+      "notesShort": "Official benchmark leaderboard, Claude Code at max effort on the 70-task 0.1 suite; reported uncertainty \u00b13.4 percentage points.",
+      "isNew": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "osworld21Offline": [
+    {
+      "rank": 1,
+      "systemName": "Claude Fable 5.2",
+      "organization": "Anthropic",
+      "scoreDisplay": "89.3%",
+      "scoreValue": 89.3,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=235",
+      "notesShort": "Self-reported on all 82 official offline tasks; 54.6% strict completion, pass@1 averaged over five attempts at max effort, 1080p, 500 steps and Opus 4.8 grader.",
+      "reportedAt": "2026-11-09",
+      "isNew": true
+    },
+    {
+      "rank": 2,
+      "systemName": "Claude Opus 5.5",
+      "organization": "Anthropic",
+      "scoreDisplay": "87.2%",
+      "scoreValue": 87.2,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=235",
+      "notesShort": "Anthropic re-evaluation on all 82 offline tasks; 53.2% strict completion, pass@1 averaged over five attempts at max effort, 1080p, 500 steps and Opus 4.8 grader.",
+      "reportedAt": "2026-11-09",
+      "isNew": true
+    },
+    {
+      "rank": 3,
+      "systemName": "Claude Fable 5.1",
+      "organization": "Anthropic",
+      "scoreDisplay": "83.5%",
+      "scoreValue": 83.5,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=235",
+      "notesShort": "Anthropic re-evaluation on all 82 offline tasks; 47.6% strict completion, pass@1 averaged over five attempts at max effort, 1080p, 500 steps and Opus 4.8 grader.",
+      "reportedAt": "2026-11-09",
+      "isNew": true
+    }
+  ]
+}

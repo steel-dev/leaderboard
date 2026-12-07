@@ -1,0 +1,37 @@
+{
+  "agentsLastExam": [
+    {
+      "rank": 1,
+      "systemName": "GPT-6.2 Astra + Codex (xhigh)",
+      "organization": "OpenAI",
+      "scoreDisplay": "78.3%",
+      "scoreValue": 78.3,
+      "sourceUrl": "https://agents-last-exam.org/leaderboard",
+      "notesShort": "Official v1.1 all-task leaderboard (122 tasks), Codex at xhigh effort; 47.5% perfect-score pass rate.",
+      "reportedAt": "2026-11-18",
+      "isNew": true
+    },
+    {
+      "rank": 2,
+      "systemName": "GPT-6.2 Sol + Codex (xhigh)",
+      "organization": "OpenAI",
+      "scoreDisplay": "72.5%",
+      "scoreValue": 72.5,
+      "sourceUrl": "https://agents-last-exam.org/leaderboard",
+      "notesShort": "Official v1.1 all-task leaderboard (122 tasks), Codex at xhigh effort; 41.8% perfect-score pass rate.",
+      "reportedAt": "2026-11-18",
+      "isNew": true
+    },
+    {
+      "rank": 3,
+      "systemName": "Claude Opus 5.5 + Claude Code (max)",
+      "organization": "Anthropic",
+      "scoreDisplay": "71.6%",
+      "scoreValue": 71.6,
+      "sourceUrl": "https://agents-last-exam.org/leaderboard",
+      "notesShort": "Official v1.1 all-task leaderboard (122 tasks), Claude Code at max effort; 43.4% perfect-score pass rate.",
+      "reportedAt": "2026-11-18",
+      "isNew": true
+    }
+  ]
+}
