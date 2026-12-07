@@ -52,7 +52,7 @@ Browser agents · Agent scope · 23 entries tracked
 
 | Rank | System | Organization | Score |
 | ---: | ------ | ------------ | ----- |
-| 1 | AutoCua + Gemini 4 Neon **(new)** | AutoCua | [99.8%](https://github.com/ComputerUseAgent/Benchmark/tree/main/webvoyager) |
+| 1 | AutoCua + Gemini 4 Neon **(new)** | AutoCua | [99.84%](https://github.com/ComputerUseAgent/Benchmark/tree/main/webvoyager) |
 | 2 | browser-control (Fable 5) **(new)** | Om Labs | [99.19%](https://github.com/omxyz/webvoyager) |
 | 3 | Alumnium **(new)** | Alumnium | [98.5%](https://alumnium.ai/blog/webvoyager-benchmark/) |
 | 4 | Surfer 2 | H Company | [97.1%](https://hcompany.ai/surfer-2) |
