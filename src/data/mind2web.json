@@ -6,9 +6,9 @@
       "organization": "AutoCua",
       "scoreDisplay": "98.7%",
       "scoreValue": 98.7,
-      "sourceUrl": "https://github.com/ComputerUseAgent/Mind2Web-Benchmark",
+      "sourceUrl": "https://github.com/ComputerUseAgent/Benchmark/tree/main/mind2web_self_judged",
       "repoUrl": "https://github.com/ComputerUseAgent/AutoCua",
-      "notesShort": "Self-reported; Browser Use's published Claude judge prompt used word for word (same judge as the bu-max row); all 300 tasks, one run. Official WebJudge (GPT-6 Luna) score was 88.0%; all 600 per-task verdicts public.",
+      "notesShort": "Self-reported; judged with Browser Use's published judge prompt, word for word (same prompt as the bu-max row), on Claude Fable 5.2 + Opus 5.5; all 300 tasks in one run; all 300 per-task verdicts public.",
       "reportedAt": "2026-12-01",
       "isNew": true
     },
