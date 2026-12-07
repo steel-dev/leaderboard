@@ -1,0 +1,37 @@
+{
+  "wandrOffline": [
+    {
+      "rank": 1,
+      "systemName": "Claude Fable 5.2",
+      "organization": "Anthropic",
+      "scoreDisplay": "82.1%",
+      "scoreValue": 82.1,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=220",
+      "notesShort": "Anthropic modified offline evaluation over 500 tasks, frozen search index, Opus 4.6 judge, search/fetch, programmatic tool calling, code execution and 980K-token budget; relaxed soft F1, not comparable to Perplexity live-web results.",
+      "reportedAt": "2026-11-09",
+      "isNew": true
+    },
+    {
+      "rank": 2,
+      "systemName": "Claude Opus 5.5",
+      "organization": "Anthropic",
+      "scoreDisplay": "72.3%",
+      "scoreValue": 72.3,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=220",
+      "notesShort": "Anthropic modified offline evaluation over 500 tasks, frozen search index, Opus 4.6 judge, search/fetch, programmatic tool calling, code execution and 980K-token budget; relaxed soft F1, not comparable to Perplexity live-web results.",
+      "reportedAt": "2026-11-09",
+      "isNew": true
+    },
+    {
+      "rank": 3,
+      "systemName": "Claude Fable 5.1",
+      "organization": "Anthropic",
+      "scoreDisplay": "68.7%",
+      "scoreValue": 68.7,
+      "sourceUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=220",
+      "notesShort": "Anthropic modified offline evaluation over 500 tasks, frozen search index, Opus 4.6 judge, search/fetch, programmatic tool calling, code execution and 980K-token budget; relaxed soft F1, not comparable to Perplexity live-web results.",
+      "reportedAt": "2026-11-09",
+      "isNew": true
+    }
+  ]
+}

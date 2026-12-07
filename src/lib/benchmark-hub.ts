@@ -9,6 +9,11 @@ import {
   mind2web,
   osworld,
   osworld2,
+  agentsLastExamFable52,
+  agentsLastExam,
+  terminalBenchScience,
+  wandrOffline,
+  osworld21Offline,
   odysseys,
   odysseys2,
   sweBenchVerified,
@@ -28,6 +33,11 @@ type BenchmarkMap = {
   mind2web: Record<string, BenchmarkResultRow[]>;
   osworld: Record<string, BenchmarkResultRow[]>;
   osworld2: Record<string, BenchmarkResultRow[]>;
+  agentsLastExamFable52: Record<string, BenchmarkResultRow[]>;
+  agentsLastExam: Record<string, BenchmarkResultRow[]>;
+  terminalBenchScience: Record<string, BenchmarkResultRow[]>;
+  wandrOffline: Record<string, BenchmarkResultRow[]>;
+  osworld21Offline: Record<string, BenchmarkResultRow[]>;
   odysseys: Record<string, BenchmarkResultRow[]>;
   odysseys2: Record<string, BenchmarkResultRow[]>;
   sweBenchVerified: Record<string, BenchmarkResultRow[]>;
@@ -47,6 +57,11 @@ const benchmarkMap: BenchmarkMap = {
   mind2web,
   osworld,
   osworld2,
+  agentsLastExamFable52,
+  agentsLastExam,
+  terminalBenchScience,
+  wandrOffline,
+  osworld21Offline,
   odysseys,
   odysseys2,
   sweBenchVerified,
@@ -63,7 +78,11 @@ export function benchmarkResults(slug: BenchmarkSlug): BenchmarkResultRow[] {
 }
 
 export type BenchmarkCategory =
-  "browser_agents" | "computer_use" | "research_search" | "coding" | "model_eval";
+  | "browser_agents"
+  | "computer_use"
+  | "research_search"
+  | "coding"
+  | "model_eval";
 
 export type BenchmarkScope = "agent" | "model" | "mixed";
 
@@ -177,6 +196,337 @@ export function renderBenchmarkDescription(meta: BenchmarkPageMeta): string {
 }
 
 export const benchmarkPages: BenchmarkPageData[] = [
+  {
+    meta: {
+      slug: "agents-last-exam-fable-5-2",
+      name: "Agents’ Last Exam v1.1 (Fable 5.2 subset)",
+      description:
+        "Agents’ Last Exam v1.1 Fable 5.2 result on 113 tasks, excluding nine downgraded tasks under the official leaderboard’s reporting policy.",
+      scoreLabel: "Partial score",
+      cardNote: "113 tasks · nine downgraded tasks excluded",
+      category: "computer_use",
+      scope: "agent",
+      about: [
+        "The official Agents’ Last Exam v1.1 leaderboard publishes a filtered result for Fable 5.2. Nine tasks with model downgrades are excluded, and the score averages over the remaining tasks.",
+        "The parent v1.1 all-task set contains 122 tasks, leaving 113 in this result. This page keeps that reporting policy separate from full-set rankings.",
+        "The score measures professional workflow outcomes through Claude Code; it does not isolate browser or GUI interaction quality.",
+      ],
+      methodology: [
+        "Track only the official Fable 5.2 v1.1 result excluding nine downgraded tasks.",
+        "The denominator is 113 tasks, calculated from the official 122-task set minus the nine exclusions.",
+        "Rank average partial credit; report perfect-score pass rate separately in the row note.",
+        "Preserve Claude Code at max effort and the official exclusion policy when adding or updating this result.",
+      ],
+      taskExamples: [
+        {
+          quote:
+            "Create machining toolpaths for the staged workpiece in PowerMill and deliver the required NC output.",
+          sourceLabel: "Official public task description; full task in gallery",
+          sourceUrl: "https://agents-last-exam.org/demo",
+        },
+        {
+          quote:
+            "Configure process parameters in Moldex3D, run the staged mold-flow analysis, and save the required outputs.",
+          sourceLabel: "Official public task description; full task in gallery",
+          sourceUrl: "https://agents-last-exam.org/demo",
+        },
+        {
+          quote:
+            "Isolate the correct foreground subject from an existing scene and rebuild it as a green-screen plate in DaVinci Resolve.",
+          sourceLabel: "Official public task description; full task in gallery",
+          sourceUrl: "https://agents-last-exam.org/demo",
+        },
+      ],
+      importantNotes: [
+        "Do not compare this filtered score directly with the 122-task all-task leaderboard; excluding tasks changes the denominator.",
+        "Only one result is tracked under this reporting policy; this page records a result rather than establishing a broad model ranking.",
+      ],
+      links: [
+        {
+          label: "Official v1.1 leaderboard",
+          url: "https://agents-last-exam.org/leaderboard",
+        },
+        {
+          label: "Public task gallery",
+          url: "https://agents-last-exam.org/demo",
+        },
+        {
+          label: "Benchmark documentation",
+          url: "https://agents-last-exam.org/docs",
+        },
+      ],
+      relatedBenchmarks: ["agents-last-exam", "osworld-2-1-offline", "wandr-offline"],
+      lastUpdated: "2026-12-07",
+    },
+    results: benchmarkResults("agentsLastExamFable52"),
+  },
+  {
+    meta: {
+      slug: "agents-last-exam",
+      name: "Agents’ Last Exam v1.1",
+      description:
+        "Agents’ Last Exam v1.1 leaderboard ranking agents by average partial credit on 122 professional workflow tasks.",
+      scoreLabel: "Partial score",
+      cardNote: "122 tasks · average partial credit",
+      category: "computer_use",
+      scope: "agent",
+      about: [
+        "Agents’ Last Exam evaluates agents on professional workflows with verifiable outcomes. Its v1.1 leaderboard covers 122 tasks: 86 on Linux and 36 on Windows.",
+        "Agents work through their configured harnesses in professional software. Scores measure the final task outcome and can include tool use beyond GUI interactions.",
+        "This page ranks average partial credit over all 122 tasks. The official leaderboard also reports a stricter pass rate, which requires a perfect task score.",
+      ],
+      methodology: [
+        "Use the v1.1 all-task set of 122 tasks; do not merge legacy v1.0 or platform-only splits.",
+        "Rank the reported average partial-credit score; keep perfect-score pass rate in the row notes.",
+        "Preserve the harness and reasoning effort; the official board opens each pairing at its strongest effort across all tasks.",
+        "Missing task scores contribute zero under the official all-task policy; filtered results belong on a separate page.",
+      ],
+      taskExamples: [
+        {
+          quote:
+            "Create machining toolpaths for the staged workpiece in PowerMill and deliver the required NC output.",
+          sourceLabel: "Official public task description; full task in gallery",
+          sourceUrl: "https://agents-last-exam.org/demo",
+        },
+        {
+          quote:
+            "Configure process parameters in Moldex3D, run the staged mold-flow analysis, and save the required outputs.",
+          sourceLabel: "Official public task description; full task in gallery",
+          sourceUrl: "https://agents-last-exam.org/demo",
+        },
+        {
+          quote:
+            "Isolate the correct foreground subject from an existing scene and rebuild it as a green-screen plate in DaVinci Resolve.",
+          sourceLabel: "Official public task description; full task in gallery",
+          sourceUrl: "https://agents-last-exam.org/demo",
+        },
+      ],
+      importantNotes: [
+        "Fable 5.2’s published result excludes nine downgraded tasks and averages over the remaining 113; it has a separate track here, rather than a rank among these full-set results.",
+        "Published task descriptions below quote the gallery; each gallery entry exposes the full instructions and evaluation.",
+        "These are official benchmark leaderboard reports, not evaluations reproduced by Steel.",
+      ],
+      links: [
+        {
+          label: "Official v1.1 leaderboard",
+          url: "https://agents-last-exam.org/leaderboard",
+        },
+        {
+          label: "Public task gallery",
+          url: "https://agents-last-exam.org/demo",
+        },
+        {
+          label: "Benchmark documentation",
+          url: "https://agents-last-exam.org/docs",
+        },
+      ],
+      relatedBenchmarks: [
+        "agents-last-exam-fable-5-2",
+        "osworld-2-1-offline",
+        "terminal-bench-science",
+      ],
+      lastUpdated: "2026-12-07",
+    },
+    results: benchmarkResults("agentsLastExam"),
+  },
+  {
+    meta: {
+      slug: "terminal-bench-science",
+      name: "Terminal-Bench-Science 0.1",
+      description:
+        "Terminal-Bench-Science 0.1 leaderboard comparing agent resolution rates on 70 scientific research tasks in terminal environments.",
+      scoreLabel: "Resolution rate",
+      cardNote: "70 scientific tasks · terminal agents",
+      category: "coding",
+      scope: "agent",
+      about: [
+        "Terminal-Bench-Science evaluates agents on research workflows across life, physical, earth, mathematical and engineering sciences. Agents work in task environments and produce artifacts for hidden tests.",
+        "This page tracks the 70-task 0.1 suite. It measures scientific work through a terminal, rather than browser navigation or desktop GUI control.",
+        "Benchmark-author evaluations and vendor reports appear as separate rows because harnesses, safeguards and evaluation settings can change the result.",
+      ],
+      methodology: [
+        "Rank the reported mean task resolution rate, expressed as a percentage.",
+        "Keep benchmark versions and task sets explicit; do not import scores from general Terminal-Bench releases.",
+        "Anthropic’s November card averages 10 trials per task (700 trials); Fable 5.2 and Mythos 5.2 use Claude Code --bare at max effort without internet access.",
+        "Retain fallback policies and reporting provenance in row notes; benchmark-author results are separate from Anthropic’s own runs.",
+      ],
+      taskExamples: [
+        {
+          quote:
+            "Reconstruct the freeze-up and ice-off dates of a lake for ten winters from bundled Landsat and MODIS imagery, using a shore-to-shore reference line and an operational compound ice criterion.",
+          sourceLabel: "Public task description; full instruction linked",
+          sourceUrl:
+            "https://hub.harborframework.com/orgs/terminal-bench-science/tasks/mendota-ice-phenology/2",
+        },
+        {
+          quote:
+            "Build a 3-D fluorescence-microscopy pipeline that segments and counts nuclei, detects primary cilia, and orients each cilium base-to-tip in three confocal z-stacks.",
+          sourceLabel: "Public task description; full instruction linked",
+          sourceUrl:
+            "https://hub.harborframework.com/orgs/terminal-bench-science/tasks/cilia-segmentation/2",
+        },
+        {
+          quote:
+            "Implement the Sinclair flexible-boundary-condition model of a Mode-I crack tip in silicon and compute its lattice-trapping range.",
+          sourceLabel: "Public task description; full instruction linked",
+          sourceUrl:
+            "https://hub.harborframework.com/orgs/terminal-bench-science/tasks/si-fracture-fbc/1",
+        },
+      ],
+      importantNotes: [
+        "Fable 5.2’s safeguards triggered a fallback model on 1.3% of requests, affecting 4.1% of trials; its score describes that release configuration.",
+        "The same model can have different vendor-reported and benchmark-author scores; adjacent rows do not establish a controlled comparison.",
+        "The examples quote complete public task descriptions; linked task pages contain the instructions, artifacts and constraints.",
+      ],
+      links: [
+        {
+          label: "Official benchmark and leaderboard",
+          url: "https://www.terminal-bench-science.ai/",
+        },
+        {
+          label: "Anthropic system card, section 8.6",
+          url: "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212",
+        },
+        {
+          label: "Public task registry",
+          url: "https://hub.harborframework.com/orgs/terminal-bench-science/datasets/terminal-bench-science/latest/tasks",
+        },
+      ],
+      relatedBenchmarks: ["swe-bench-verified", "osworld-2-1-offline", "gaia"],
+      lastUpdated: "2026-12-07",
+    },
+    results: benchmarkResults("terminalBenchScience"),
+  },
+  {
+    meta: {
+      category: "computer_use",
+      scope: "agent",
+      lastUpdated: "2026-12-07",
+      slug: "osworld-2-1-offline",
+      name: "OSWorld 2.1 (offline)",
+      description:
+        "OSWorld 2.1 offline leaderboard ranking computer-use agents by partial credit on the official 82-task offline subset.",
+      scoreLabel: "Partial score",
+      cardNote: "82 offline tasks · partial credit",
+      about: [
+        "OSWorld 2.1 tests long desktop workflows in an Ubuntu VM using screenshots, mouse actions and keyboard input. This page covers the official 82-task offline subset of its 108 tasks.",
+        "This track ranks partial credit across task checkpoints. Strict completion requires every checkpoint to pass; each row also reports that stricter result.",
+        "The initial rows come from Anthropic’s November 2026 system card. They do not reproduce the older OSWorld 2.0 runs or establish performance on the full 108-task suite.",
+      ],
+      methodology: [
+        "Use only the osworld-v2.1 official 82-task offline list; the virtual machine has no internet access.",
+        "Rank mean per-task checkpoint credit, expressed as a percentage; keep strict completion separate.",
+        "Anthropic reports pass@1 averaged over five independent attempts per task at max effort, with 1080p screenshots and 500 action steps.",
+        "Tasks requiring a model grader use Claude Opus 4.8; model, harness and grader differences must stay in row notes.",
+      ],
+      taskExamples: [
+        {
+          quote: "Please help me submit a reimbursement claim in the ExpenseFlow system.",
+          sourceLabel: "OSWorld 2.0 paper (Task 008)",
+          sourceUrl: "https://arxiv.org/abs/2606.29537",
+        },
+        {
+          quote: "Help me fill out this DS-2019 application for my J-1 student visa.",
+          sourceLabel: "OSWorld 2.0 paper",
+          sourceUrl: "https://arxiv.org/abs/2606.29537",
+        },
+        {
+          quote:
+            "Go to the TravelHub booking page for Le Meurice and select the Deluxe Suite, stopping before the user enters personal information.",
+          sourceLabel: "OSWorld 2.0 paper (Task 052)",
+          sourceUrl: "https://arxiv.org/abs/2606.29537",
+        },
+      ],
+      importantNotes: [
+        "These are vendor-reported evaluations; Opus 5.5 and Fable 5.1 were re-evaluated under the same configuration as Fable 5.2.",
+        "Do not mix full-set OSWorld 2.1 results, older OSWorld 2.0 releases, or binary success rates into this partial-credit track.",
+        "The examples below describe tasks from the parent suite; tasks 008 and 052 are included in the official offline list.",
+      ],
+      links: [
+        {
+          label: "Anthropic system card, section 8.13.3",
+          url: "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=235",
+        },
+        {
+          label: "Official 82-task offline list",
+          url: "https://github.com/xlang-ai/OSWorld-V2/blob/osworld-v2.1/evaluation_examples/test_v2_offline_no_internet.json",
+        },
+        {
+          label: "OSWorld 2.1 release",
+          url: "https://github.com/xlang-ai/OSWorld-V2/releases/tag/osworld-v2.1",
+        },
+      ],
+      relatedBenchmarks: ["osworld-2", "osworld", "online-mind2web"],
+    },
+    results: benchmarkResults("osworld21Offline"),
+  },
+  {
+    meta: {
+      slug: "wandr-offline",
+      name: "WANDR (offline)",
+      description:
+        "WANDR offline leaderboard for wide web research, using Anthropic’s frozen-index evaluation and relaxed soft F1 across 500 tasks.",
+      scoreLabel: "Relaxed soft F1",
+      cardNote: "Frozen search index · 500 tasks",
+      category: "research_search",
+      scope: "agent",
+      about: [
+        "WANDR evaluates broad research: finding many entities, collecting facts about each and returning structured records with supporting citations. Perplexity publishes 500 tasks and an evaluation harness.",
+        "This page tracks Anthropic’s modified offline evaluation. Search and fetch tools access a frozen index, and Claude Opus 4.6 judges the evidence.",
+        "Scores measure verified research coverage, rather than successful clicks or desktop task completion. The live-web evaluation uses different tools and grading, so its results belong on a separate track.",
+      ],
+      methodology: [
+        "Rank relaxed soft F1, expressed as a percentage and averaged over all 500 tasks.",
+        "Soft F1 balances verified precision and research coverage, with partial credit for verified facts.",
+        "Anthropic uses web search, web fetch, programmatic tool calling and code execution with a 980K-token task budget.",
+        "The judge re-fetches cited URLs; malformed entity rows are dropped without failing the entire task.",
+      ],
+      taskExamples: [
+        {
+          quote:
+            "For 80+ currently open senior AI-governance roles at US-based employers with location flexibility, supply the live job posting page (i.e. 1+ URL).\n\nRequirements:\n- The page must clearly identify the employer and the exact role title.\n- The page must be a currently-open live posting, not a careers index page.\n- The role must be Director-, VP-, Head-, or Chief-level.\n- The role must be about AI governance, responsible AI, AI compliance, or AI ethics.\n- The page must explicitly indicate remote, hybrid, or flexible location.\n- If the page shows a salary range, it should be provided.",
+          sourceLabel: "WANDR task prompt; shared rules and output schema in source",
+          sourceUrl:
+            "https://raw.githubusercontent.com/perplexityai/wandr/main/datasets/wandr/ai-governance-jobs/instruction.md",
+        },
+        {
+          quote:
+            "For 80+ funding announcements of AI products or AI-oriented companies within March 1-7, 2026, supply a corroborating source (i.e. 1+ URL per announcement).\n\nRequirements:\n- The page must identify the company or product as AI-oriented: AI/ML software, generative AI, AI agents, AI infrastructure, AI governance, robotics/autonomous systems, computer vision, model/data infrastructure, or a vertical product where AI is a core capability.\n- The page must describe a concrete funding event: raised, closed, secured, or announced funding/financing, with enough detail to identify the amount, round/stage, investors, or equivalent financing terms.\n- The page must establish that the funding announcement, public report, or round date falls within March 1-7, 2026.",
+          sourceLabel: "WANDR task prompt; shared rules and output schema in source",
+          sourceUrl:
+            "https://raw.githubusercontent.com/perplexityai/wandr/main/datasets/wandr/ai-funding-announcements/instruction.md",
+        },
+        {
+          quote:
+            'For all the 30 jurisdictions listed below, identify the public or last-resort adult-guardianship arrangement (1+ per jurisdiction) and supply a source (i.e. 1+ URL) that substantiates what institutional mechanism serves when an adult needs a guardian and no suitable private guardian is available.\n\nThe aim is a DC-and-peer comparison base for adult civil guardianship focused on the institutional fallback.\n\nTarget jurisdictions:\n- **District of Columbia**\n- **Alaska**\n- **Maricopa County, Arizona**\n- **Ada County, Idaho**\n- **Maryland**\n- **Minnesota**\n- **North Dakota**\n- **Washington**\n- **Texas**\n- **California**\n- **New York**\n- **Illinois**\n- **Florida**\n- **Virginia**\n- **Massachusetts**\n- **Colorado**\n- **Oregon**\n- **Nevada**\n- **Georgia**\n- **Maine**\n- **Pennsylvania**\n- **New Jersey**\n- **Tennessee**\n- **Ohio**\n- **North Carolina**\n- **Michigan**\n- **Los Angeles County, California**\n- **Cook County, Illinois**\n- **Multnomah County, Oregon**\n- **San Francisco County, California**\n\nRequirements:\n- The page must clearly tie the arrangement named to the jurisdiction in scope.\n- The page must communicate its adult-guardianship legal / institutional authority, e.g. through court or agency identity, code / statute / rule headings, department or office titles, public guardian / public fiduciary labels, authorizing-law references, official forms or manuals, or comparable authority-bearing page text.\n- The page must identify or describe the public or last-resort arrangement itself: a statewide office, agency, public guardianship program, county public guardian / fiduciary, court fiduciary panel, contracted-provider system, etc. A generic rule that a court may appoint "a suitable person" is not enough by itself.\n- The page must expose a tangible arrangement detail, such as who serves / when the fallback is triggered / what adult population is covered / what services or duties are performed / ...',
+          sourceLabel: "WANDR task prompt; shared rules and output schema in source",
+          sourceUrl:
+            "https://raw.githubusercontent.com/perplexityai/wandr/main/datasets/wandr/adult-guardianship-programs/instruction.md",
+        },
+      ],
+      importantNotes: [
+        "Initial rows are self-reported by Anthropic; its frozen-index tools, prompts and Opus 4.6 judge differ from Perplexity’s live-web setup and GPT-5.4 judge.",
+        "Do not compare these scores directly with Perplexity’s published live-web results or interpret them as GUI browser success rates.",
+      ],
+      links: [
+        {
+          label: "Anthropic system card, section 8.11.3",
+          url: "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=220",
+        },
+        {
+          label: "WANDR repository and public tasks",
+          url: "https://github.com/perplexityai/wandr",
+        },
+        {
+          label: "WANDR paper",
+          url: "https://arxiv.org/abs/2608.14747",
+        },
+      ],
+      relatedBenchmarks: ["draco", "browsecomp", "gaia"],
+      lastUpdated: "2026-12-07",
+    },
+    results: benchmarkResults("wandrOffline"),
+  },
   {
     meta: {
       slug: "odysseys2",
@@ -427,7 +777,7 @@ export const benchmarkPages: BenchmarkPageData[] = [
         { label: "simple-evals repository", url: "https://github.com/openai/simple-evals" },
       ],
       relatedBenchmarks: ["draco", "gaia", "webvoyager", "online-mind2web"],
-      lastUpdated: "2026-10-11",
+      lastUpdated: "2026-12-07",
     },
     results: benchmarkResults("browsecomp") ?? [],
   },
@@ -801,6 +1151,7 @@ export const benchmarkPages: BenchmarkPageData[] = [
         },
       ],
       importantNotes: [
+        "OSWorld 2.1 changes tasks, assets and evaluators; its official 82-task offline partial-credit results have a separate leaderboard (OSWorld 2.1 offline).",
         "Rows mix benchmark-author runs, vendor self-reports, and independent co-author runs (Snorkel AI, Simular); step budgets, releases, and graders differ, so read each row's note before comparing ranks.",
         "Binary completion stays low (best tracked is 32.0%, Muse Spark 1.3) while partial scores pass 75%, so read both metrics; a partial score is not comparable to OSWorld 1.0/Verified pass rates.",
         "Release mixing is the main trap: the 06.24 and 08.08 releases change tasks and grading, OpenAI's 08.08 numbers use the offline subset, and Anthropic states its Fable 5.1 run modified tasks and grading.",
@@ -821,8 +1172,8 @@ export const benchmarkPages: BenchmarkPageData[] = [
           url: "https://snorkel.ai/leaderboard/os-world-2-0/",
         },
       ],
-      relatedBenchmarks: ["osworld", "webarena"],
-      lastUpdated: "2026-09-30",
+      relatedBenchmarks: ["osworld-2-1-offline", "osworld", "webarena"],
+      lastUpdated: "2026-12-07",
     },
     results: benchmarkResults("osworld2") ?? [],
   },

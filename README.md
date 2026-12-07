@@ -14,6 +14,76 @@ The tables below show the current top entries on each tracked benchmark. Each se
 
 <!-- LEADERBOARDS:START -->
 
+### [Agents’ Last Exam v1.1 (Fable 5.2 subset)](https://leaderboard.steel.dev/leaderboards/agents-last-exam-fable-5-2)
+
+Computer use · Agent scope · 1 entry tracked
+
+| Rank | System | Organization | Partial score |
+| ---: | ------ | ------------ | ----- |
+| 1 | Claude Fable 5.2 + Claude Code (max) **(new)** | Anthropic | [72.8%](https://agents-last-exam.org/leaderboard) |
+
+[View on the leaderboard →](https://leaderboard.steel.dev/leaderboards/agents-last-exam-fable-5-2)
+
+---
+
+### [Agents’ Last Exam v1.1](https://leaderboard.steel.dev/leaderboards/agents-last-exam)
+
+Computer use · Agent scope · 3 entries tracked
+
+| Rank | System | Organization | Partial score |
+| ---: | ------ | ------------ | ----- |
+| 1 | GPT-6.2 Astra + Codex (xhigh) **(new)** | OpenAI | [78.3%](https://agents-last-exam.org/leaderboard) |
+| 2 | GPT-6.2 Sol + Codex (xhigh) **(new)** | OpenAI | [72.5%](https://agents-last-exam.org/leaderboard) |
+| 3 | Claude Opus 5.5 + Claude Code (max) **(new)** | Anthropic | [71.6%](https://agents-last-exam.org/leaderboard) |
+
+[View on the leaderboard →](https://leaderboard.steel.dev/leaderboards/agents-last-exam)
+
+---
+
+### [Terminal-Bench-Science 0.1](https://leaderboard.steel.dev/leaderboards/terminal-bench-science)
+
+Coding · Agent scope · 7 entries tracked
+
+| Rank | System | Organization | Resolution rate |
+| ---: | ------ | ------------ | ----- |
+| 1 | Claude Mythos 5.2 (Anthropic run) **(new)** | Anthropic | [75.3%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212) |
+| 2 | Claude Fable 5.2 (Anthropic run) **(new)** | Anthropic | [74.6%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212) |
+| 3 | GPT-6 Astra (benchmark-author run) **(new)** | OpenAI | [68.1%](https://www.terminal-bench-science.ai/) |
+| 4 | Claude Opus 5.5 (benchmark-author run) **(new)** | Anthropic | [63.3%](https://www.terminal-bench-science.ai/) |
+| 5 | Claude Opus 5.5 (Anthropic run) **(new)** | Anthropic | [58.7%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=212) |
+
+[See all 7 entries →](https://leaderboard.steel.dev/leaderboards/terminal-bench-science)
+
+---
+
+### [OSWorld 2.1 (offline)](https://leaderboard.steel.dev/leaderboards/osworld-2-1-offline)
+
+Computer use · Agent scope · 3 entries tracked
+
+| Rank | System | Organization | Partial score |
+| ---: | ------ | ------------ | ----- |
+| 1 | Claude Fable 5.2 **(new)** | Anthropic | [89.3%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=235) |
+| 2 | Claude Opus 5.5 **(new)** | Anthropic | [87.2%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=235) |
+| 3 | Claude Fable 5.1 **(new)** | Anthropic | [83.5%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=235) |
+
+[View on the leaderboard →](https://leaderboard.steel.dev/leaderboards/osworld-2-1-offline)
+
+---
+
+### [WANDR (offline)](https://leaderboard.steel.dev/leaderboards/wandr-offline)
+
+Research/search · Agent scope · 3 entries tracked
+
+| Rank | System | Organization | Relaxed soft F1 |
+| ---: | ------ | ------------ | ----- |
+| 1 | Claude Fable 5.2 **(new)** | Anthropic | [82.1%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=220) |
+| 2 | Claude Opus 5.5 **(new)** | Anthropic | [72.3%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=220) |
+| 3 | Claude Fable 5.1 **(new)** | Anthropic | [68.7%](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=220) |
+
+[View on the leaderboard →](https://leaderboard.steel.dev/leaderboards/wandr-offline)
+
+---
+
 ### [Odysseys2](https://leaderboard.steel.dev/leaderboards/odysseys2)
 
 Browser agents · Agent scope · 31 entries tracked
@@ -64,17 +134,17 @@ Browser agents · Agent scope · 22 entries tracked
 
 ### [BrowseComp](https://leaderboard.steel.dev/leaderboards/browsecomp)
 
-Research/search · Mixed scope · 104 entries tracked
+Research/search · Mixed scope · 105 entries tracked
 
 | Rank | System | Organization | Score |
 | ---: | ------ | ------------ | ----- |
 | 1 | GPT-5.6 Sol Ultra **(new)** | OpenAI | [92.2%](https://openai.com/index/gpt-5-6/) |
-| 2 | GPT-6 Astra **(new)** | OpenAI | [91.5%](https://openai.com/index/gpt-6-astra/) |
-| 3 | Kimi K3 **(new)** | Moonshot AI | [91.2%](https://www.kimi.com/blog/kimi-k3) |
-| 4 | Claude Opus 5 **(new)** | Anthropic | [90.8%](https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf) |
-| 5 | GPT-5.6 Sol **(new)** | OpenAI | [90.4%](https://openai.com/index/gpt-5-6/) |
+| 2 | Kimi K3.1 Pro (max) **(new)** | Moonshot AI | [92.1%](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
+| 3 | GPT-6 Astra **(new)** | OpenAI | [91.5%](https://openai.com/index/gpt-6-astra/) |
+| 4 | Kimi K3 **(new)** | Moonshot AI | [91.2%](https://www.kimi.com/blog/kimi-k3) |
+| 5 | Claude Opus 5 **(new)** | Anthropic | [90.8%](https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf) |
 
-[See all 104 entries →](https://leaderboard.steel.dev/leaderboards/browsecomp)
+[See all 105 entries →](https://leaderboard.steel.dev/leaderboards/browsecomp)
 
 ---
 
