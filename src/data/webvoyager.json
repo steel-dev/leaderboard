@@ -47,6 +47,17 @@
     },
     {
       "rank": 5,
+      "systemName": "53ON Harness (Qwen4 Max)",
+      "organization": "53ON",
+      "scoreDisplay": "94.5%",
+      "scoreValue": 94.5,
+      "sourceUrl": "https://github.com/53on/webvoyager-615",
+      "notesShort": "Self-reported, system-level; 581/615 on the omxyz current set (50 dates moved to 2027); WebVoyager paper judge prompt with Claude Sonnet 5.5; re-runs only on the agent's own FAILED/BLOCKED/timeout (≤3) plus 14 after tool or environment fixes; no step cap (92.8% with 15); 93.3% without 7 successes that used a console; one run 79.2%; owner passed human checks by hand.",
+      "reportedAt": "2026-12-13",
+      "isNew": true
+    },
+    {
+      "rank": 6,
       "systemName": "Magnitude",
       "organization": "Magnitude",
       "scoreDisplay": "93.9%",
@@ -57,7 +68,7 @@
       "reportedAt": "2025-07"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "systemName": "Surfer-H + Holo1",
       "organization": "H Company",
       "scoreDisplay": "92.2%",
@@ -68,7 +79,7 @@
       "reportedAt": "2025-06"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "systemName": "browser-control (Opus 4.8)",
       "organization": "browser-control",
       "scoreDisplay": "90.41%",
@@ -80,7 +91,7 @@
       "isNew": true
     },
     {
-      "rank": 8,
+      "rank": 9,
       "systemName": "Browserable",
       "organization": "Browserable",
       "scoreDisplay": "90.4%",
@@ -91,7 +102,7 @@
       "reportedAt": "2025-04"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "systemName": "Browser Use",
       "organization": "Browser Use",
       "scoreDisplay": "89.1%",
@@ -102,7 +113,7 @@
       "reportedAt": "2024-12"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "systemName": "GLM-5V-Turbo",
       "organization": "Z.ai",
       "scoreDisplay": "88.5%",
@@ -113,17 +124,17 @@
       "isNew": true
     },
     {
-      "rank": 11,
+      "rank": 12,
       "systemName": "Agent Kura",
       "organization": "Kura",
       "scoreDisplay": "87.0%",
-      "scoreValue": 87.0,
+      "scoreValue": 87,
       "sourceUrl": "https://www.trykura.com/benchmarks",
       "notesShort": "602/643 tasks (41 removed for invalid/auth issues); reported on trykura.com.",
       "reportedAt": "2024-11"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "systemName": "Operator",
       "organization": "OpenAI",
       "scoreDisplay": "87%",
@@ -133,7 +144,7 @@
       "reportedAt": "2025-01"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "systemName": "Notte",
       "organization": "Notte",
       "scoreDisplay": "86.2%",
@@ -144,7 +155,7 @@
       "reportedAt": "2025-04"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "systemName": "Skyvern 2.0",
       "organization": "Skyvern",
       "scoreDisplay": "85.85%",
@@ -155,7 +166,7 @@
       "reportedAt": "2025-01"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "systemName": "Project Mariner",
       "organization": "Google",
       "scoreDisplay": "83.5%",
@@ -165,7 +176,7 @@
       "reportedAt": "2024-12"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "systemName": "Wuying-Browser-Agent-27B",
       "organization": "Alibaba Cloud",
       "scoreDisplay": "80.6%",
@@ -176,7 +187,7 @@
       "isNew": true
     },
     {
-      "rank": 17,
+      "rank": 18,
       "systemName": "Agent-E",
       "organization": "Emergence AI",
       "scoreDisplay": "73.2%",
@@ -187,7 +198,7 @@
       "reportedAt": "2024-07"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "systemName": "WebSight",
       "organization": "Academic Research",
       "scoreDisplay": "68%",
@@ -197,7 +208,7 @@
       "reportedAt": "2025-08"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "systemName": "Runner H 0.1",
       "organization": "H Company",
       "scoreDisplay": "67%",
@@ -207,7 +218,7 @@
       "reportedAt": "2025-03"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "systemName": "WebVoyager",
       "organization": "Academic Research",
       "scoreDisplay": "59.1%",
@@ -218,17 +229,17 @@
       "reportedAt": "2024-01"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "systemName": "Anthropic Computer Use 3.5",
       "organization": "Anthropic",
       "scoreDisplay": "56.0%",
-      "scoreValue": 56.0,
+      "scoreValue": 56,
       "sourceUrl": "https://www.trykura.com/benchmarks",
       "notesShort": "Sampled 50/602 tasks for direct comparison; reported on trykura.com.",
       "reportedAt": "2024-11"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "systemName": "WILBUR",
       "organization": "Bardeen / UC Berkeley",
       "scoreDisplay": "53%",
@@ -238,7 +249,7 @@
       "reportedAt": "2024-04"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "systemName": "GPT-4 (All Tools)",
       "organization": "OpenAI",
       "scoreDisplay": "30.8%",
