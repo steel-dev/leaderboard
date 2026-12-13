@@ -48,17 +48,17 @@ Browser agents · Agent scope · 44 entries tracked
 
 ### [WebVoyager](https://leaderboard.steel.dev/leaderboards/webvoyager)
 
-Browser agents · Agent scope · 23 entries tracked
+Browser agents · Agent scope · 24 entries tracked
 
 | Rank | System | Organization | Score |
 | ---: | ------ | ------------ | ----- |
 | 1 | AutoCua + Gemini 4 Neon **(new)** | AutoCua | [99.84%](https://github.com/ComputerUseAgent/Benchmark/tree/main/webvoyager) |
 | 2 | browser-control (Fable 5) **(new)** | Om Labs | [99.19%](https://github.com/omxyz/webvoyager) |
 | 3 | Alumnium **(new)** | Alumnium | [98.5%](https://alumnium.ai/blog/webvoyager-benchmark/) |
-| 4 | Surfer 2 | H Company | [97.1%](https://hcompany.ai/surfer-2) |
-| 5 | Magnitude | Magnitude | [93.9%](https://github.com/magnitudedev/webvoyager) |
+| 4 | Webwright (Qwen3.8-Max) **(new)** | Beijing XingYun Digital Technology Co., Ltd | [97.39%](https://github.com/weiyali1/webwright-webvoyager) |
+| 5 | Surfer 2 | H Company | [97.1%](https://hcompany.ai/surfer-2) |
 
-[See all 23 entries →](https://leaderboard.steel.dev/leaderboards/webvoyager)
+[See all 24 entries →](https://leaderboard.steel.dev/leaderboards/webvoyager)
 
 ---
 
