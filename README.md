@@ -48,7 +48,7 @@ Browser agents · Agent scope · 44 entries tracked
 
 ### [WebVoyager](https://leaderboard.steel.dev/leaderboards/webvoyager)
 
-Browser agents · Agent scope · 23 entries tracked
+Browser agents · Agent scope · 24 entries tracked
 
 | Rank | System | Organization | Score |
 | ---: | ------ | ------------ | ----- |
@@ -58,7 +58,7 @@ Browser agents · Agent scope · 23 entries tracked
 | 4 | Surfer 2 | H Company | [97.1%](https://hcompany.ai/surfer-2) |
 | 5 | Magnitude | Magnitude | [93.9%](https://github.com/magnitudedev/webvoyager) |
 
-[See all 23 entries →](https://leaderboard.steel.dev/leaderboards/webvoyager)
+[See all 24 entries →](https://leaderboard.steel.dev/leaderboards/webvoyager)
 
 ---
 
