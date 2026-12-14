@@ -1,0 +1,114 @@
+{
+  "workgradeWave1": [
+    {
+      "rank": 1,
+      "systemName": "Claude Fable 5.2",
+      "organization": "Anthropic",
+      "scoreDisplay": "96.75/100",
+      "scoreValue": 96.75,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-claude-fable-5-2",
+      "notesShort": "Workgrade tested this setup with tools at max effort and reported 95–99 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 2,
+      "systemName": "Claude Opus 5.5",
+      "organization": "Anthropic",
+      "scoreDisplay": "96.00/100",
+      "scoreValue": 96,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-claude-opus-5-5",
+      "notesShort": "Workgrade tested this setup with tools at high effort and reported 94–98 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 2,
+      "systemName": "Claude Sonnet 5.5",
+      "organization": "Anthropic",
+      "scoreDisplay": "96.00/100",
+      "scoreValue": 96,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-claude-sonnet-5-5",
+      "notesShort": "Workgrade tested this setup with tools at high effort and reported 94–98 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 4,
+      "systemName": "GPT-6.2 Sol",
+      "organization": "OpenAI",
+      "scoreDisplay": "95.00/100",
+      "scoreValue": 95,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-gpt-6.2-sol",
+      "notesShort": "Workgrade tested this setup with tools at high effort and reported 92–97 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 4,
+      "systemName": "Grok 4.7",
+      "organization": "xAI",
+      "scoreDisplay": "95.00/100",
+      "scoreValue": 95,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-grok-4.7",
+      "notesShort": "Workgrade tested this setup with tools at high effort and reported 93–97 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 6,
+      "systemName": "GPT-6.2 Astra",
+      "organization": "OpenAI",
+      "scoreDisplay": "94.50/100",
+      "scoreValue": 94.5,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-gpt-6.2-astra",
+      "notesShort": "Workgrade tested this setup with tools at max effort and reported 92–96 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 7,
+      "systemName": "Gemini 4 Hydrogen",
+      "organization": "Google DeepMind",
+      "scoreDisplay": "94.25/100",
+      "scoreValue": 94.25,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-gemini-4-hydrogen",
+      "notesShort": "Workgrade tested this setup with tools at high effort and reported 92–97 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 8,
+      "systemName": "Gemini 4 Neon",
+      "organization": "Google DeepMind",
+      "scoreDisplay": "93.75/100",
+      "scoreValue": 93.75,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-gemini-4-neon",
+      "notesShort": "Workgrade tested 12 scenarios with tools at high effort, a step below the xhigh setting in the separate run without tools.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 9,
+      "systemName": "Claude Haiku 5.5",
+      "organization": "Anthropic",
+      "scoreDisplay": "92.50/100",
+      "scoreValue": 92.5,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-claude-haiku-5-5",
+      "notesShort": "Workgrade tested this setup with tools at high effort and reported 88–98 points across the four suites.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 10,
+      "systemName": "Qwen3.8 Flash Next (UD-Q4_K_XL Local)",
+      "organization": "Alibaba Qwen",
+      "scoreDisplay": "91.25/100",
+      "scoreValue": 91.25,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-qwen3.8-flash-next-ud-q4-k-xl",
+      "notesShort": "Workgrade used the supplied tools with a modified local GGUF build, high effort requested and thinking disabled.",
+      "reportedAt": "2026-12-13"
+    },
+    {
+      "rank": 11,
+      "systemName": "Qwen3.8 27B MLX (Local)",
+      "organization": "Alibaba Qwen",
+      "scoreDisplay": "85.00/100",
+      "scoreValue": 85,
+      "sourceUrl": "https://workgrade.org/results/?study=core#model-qwen3.8-27b",
+      "notesShort": "Workgrade tested the local MLX build on 12 scenarios with the supplied tools at high effort.",
+      "reportedAt": "2026-12-13"
+    }
+  ]
+}
