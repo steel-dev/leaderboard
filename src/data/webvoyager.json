@@ -62,7 +62,7 @@
       "organization": "China Mobile (Hangzhou) Information Technology Co., Ltd",
       "scoreDisplay": "92.68%",
       "scoreValue": 92.68,
-      "sourceUrl": "https://github.com/LingxiClaw/lingxiclaw-webvoyager-kimi-k3-20261215/blob/main/REPORT.md",
+      "sourceUrl": "https://github.com/LingxiClaw/lingxiclaw-webvoyager-kimi-k3-20261215/blob/0ba20344e8fc93d81ef09b3b3f9e37fee0bd2ab0/REPORT.md",
       "notesShort": "Self-reported system result of 570/615 on the Om Labs subset with date-only changes to 50 travel prompts, 100 browser calls per attempt, four task retries after HTTP 500 errors and four Doubao judge requests repeated after connection errors.",
       "reportedAt": "2026-12-15",
       "isNew": true
