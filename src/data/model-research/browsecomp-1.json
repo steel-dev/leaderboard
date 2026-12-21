@@ -683,6 +683,28 @@
         }
       ],
       "checkedAt": "2026-10-10"
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "weights": "open",
+      "totalParametersB": 2800,
+      "activeParametersB": 104,
+      "size": "large",
+      "basis": "parameters",
+      "confidence": "high",
+      "notes": "Published 2.8T total parameters and 104B active parameters; size uses total parameters. Public non-gated checkpoint inventory contains 96 safetensors shards under the Kimi K3.1 Pro license. BrowseComp uses this model with context compaction; no additional runtime model is identified.",
+      "sources": [
+        {
+          "title": "Moonshot Kimi K3.1 Pro model card and evaluation setup",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+        },
+        {
+          "title": "Public checkpoint inventory",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main"
+        }
+      ],
+      "checkedAt": "2026-12-07"
     }
   ],
   "submissions": [
@@ -1153,6 +1175,19 @@
         {
           "title": "Reported BrowseComp evaluation",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+        }
+      ]
+    },
+    {
+      "systemName": "Kimi K3.1 Pro (max)",
+      "kind": "model",
+      "modelIds": ["kimi-k3-1-pro"],
+      "harnessCode": "not-applicable",
+      "notes": "Named checkpoint at max effort with 200K-token context compaction and 500-step limit; evaluation judges are not runtime stack components.",
+      "sources": [
+        {
+          "title": "Moonshot Kimi K3.1 Pro model card and evaluation setup",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
         }
       ]
     }

@@ -1,0 +1,15 @@
+{
+  "agentsLastExamFable52": [
+    {
+      "rank": 1,
+      "systemName": "Claude Fable 5.2 + Claude Code (max)",
+      "organization": "Anthropic",
+      "scoreDisplay": "72.8%",
+      "scoreValue": 72.8,
+      "sourceUrl": "https://agents-last-exam.org/leaderboard",
+      "notesShort": "Official v1.1 leaderboard; nine downgraded tasks excluded (113 of 122 remain), Claude Code at max effort; 46.9% perfect-score pass rate.",
+      "reportedAt": "2026-11-18",
+      "isNew": true
+    }
+  ]
+}
