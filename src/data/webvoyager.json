@@ -51,7 +51,7 @@
       "organization": "53ON",
       "scoreDisplay": "94.5%",
       "scoreValue": 94.5,
-      "sourceUrl": "https://github.com/53on/webvoyager-615",
+      "sourceUrl": "https://github.com/53on/webvoyager-615/blob/f07528962db92d9c9edfec296a388a7386cebd55/README.md",
       "notesShort": "Self-reported, system-level; 581/615 on the omxyz current set (50 dates moved to 2027); WebVoyager paper judge prompt with Claude Sonnet 5.5; re-runs only on the agent's own FAILED/BLOCKED/timeout (≤3) plus 14 after tool or environment fixes; no step cap (92.8% with 15); 93.3% without 7 successes that used a console; one run 79.2%; owner passed human checks by hand.",
       "reportedAt": "2026-12-13",
       "isNew": true
@@ -128,7 +128,7 @@
       "systemName": "Agent Kura",
       "organization": "Kura",
       "scoreDisplay": "87.0%",
-      "scoreValue": 87,
+      "scoreValue": 87.0,
       "sourceUrl": "https://www.trykura.com/benchmarks",
       "notesShort": "602/643 tasks (41 removed for invalid/auth issues); reported on trykura.com.",
       "reportedAt": "2024-11"
@@ -137,8 +137,8 @@
       "rank": 12,
       "systemName": "Operator",
       "organization": "OpenAI",
-      "scoreDisplay": "87%",
-      "scoreValue": 87,
+      "scoreDisplay": "87.0%",
+      "scoreValue": 87.0,
       "sourceUrl": "https://openai.com/index/computer-using-agent/",
       "notesShort": "Native browser integration using proprietary vision-control models.",
       "reportedAt": "2025-01"
@@ -233,7 +233,7 @@
       "systemName": "Anthropic Computer Use 3.5",
       "organization": "Anthropic",
       "scoreDisplay": "56.0%",
-      "scoreValue": 56,
+      "scoreValue": 56.0,
       "sourceUrl": "https://www.trykura.com/benchmarks",
       "notesShort": "Sampled 50/602 tasks for direct comparison; reported on trykura.com.",
       "reportedAt": "2024-11"
