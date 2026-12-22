@@ -126,8 +126,8 @@
       "rank": 11,
       "systemName": "Operator",
       "organization": "OpenAI",
-      "scoreDisplay": "87%",
-      "scoreValue": 87,
+      "scoreDisplay": "87.0%",
+      "scoreValue": 87.0,
       "sourceUrl": "https://openai.com/index/computer-using-agent/",
       "notesShort": "Native browser integration using proprietary vision-control models.",
       "reportedAt": "2025-01"
@@ -192,7 +192,7 @@
       "organization": "53ON",
       "scoreDisplay": "69.6%",
       "scoreValue": 69.6,
-      "sourceUrl": "https://github.com/53on/webvoyager-open-weights",
+      "sourceUrl": "https://github.com/53on/webvoyager-open-weights/blob/eee8da0cf12d0e20fa6aba1cc4c337c45306babb/README.md",
       "notesShort": "Self-reported; open weights (Huihui-Qwen4-35B-A3B-abliterated, 4-bit) on one home machine; 428/615 on the omxyz current set (dates moved), one attempt per task, up to 30 actions, conditions and task list committed before the first task; bot walls count as failures (54.8% within 15 actions); WebVoyager paper judge prompt with Claude Sonnet 5.5. Reported apart: 81.3% after the owner passed human checks by hand, nine re-runs and ten answers judged again in full; Cambridge Dictionary counts as 0 of 41.",
       "reportedAt": "2026-12-20",
       "isNew": true
