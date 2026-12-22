@@ -700,7 +700,7 @@ export const benchmarkPages: BenchmarkPageData[] = [
         },
       ],
       relatedBenchmarks: ["swe-bench-verified", "tau-bench", "agentbench"],
-      lastUpdated: "2026-06-08",
+      lastUpdated: "2026-12-22",
     },
     results: benchmarkResults("aiderPolyglot") ?? [],
   },
