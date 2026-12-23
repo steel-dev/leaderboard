@@ -15,6 +15,7 @@ import {
   tauBench,
   webarena,
   webvoyager,
+  workgradeWave1,
 } from "../data/index.js";
 
 type BenchmarkMap = {
@@ -34,6 +35,7 @@ type BenchmarkMap = {
   tauBench: Record<string, BenchmarkResultRow[]>;
   webarena: Record<string, BenchmarkResultRow[]>;
   webvoyager: Record<string, BenchmarkResultRow[]>;
+  workgradeWave1: Record<string, BenchmarkResultRow[]>;
 };
 
 const benchmarkMap: BenchmarkMap = {
@@ -53,6 +55,7 @@ const benchmarkMap: BenchmarkMap = {
   tauBench,
   webarena,
   webvoyager,
+  workgradeWave1,
 };
 
 type BenchmarkSlug = keyof typeof benchmarkMap;
@@ -63,7 +66,11 @@ export function benchmarkResults(slug: BenchmarkSlug): BenchmarkResultRow[] {
 }
 
 export type BenchmarkCategory =
-  "browser_agents" | "computer_use" | "research_search" | "coding" | "model_eval";
+  | "browser_agents"
+  | "computer_use"
+  | "research_search"
+  | "coding"
+  | "model_eval";
 
 export type BenchmarkScope = "agent" | "model" | "mixed";
 
@@ -1192,6 +1199,94 @@ export const benchmarkPages: BenchmarkPageData[] = [
       lastUpdated: "2026-04-16",
     },
     results: benchmarkResults("agentBench") ?? [],
+  },
+  {
+    meta: {
+      slug: "workgrade-wave-1",
+      name: "Workgrade Wave 1 (tools)",
+      cardNote: "With tools · 12 simulated jobs · four suites · points out of 100",
+      description:
+        "Workgrade Wave 1 compares how AI agents use tools, handle changing records and respect approval limits across 12 simulated jobs, scored out of 100.",
+      seoHook: "12 simulated business tasks with tools, ranked by mean points across four suites",
+      categoryLabel: "Business Agent",
+      category: "model_eval",
+      scope: "agent",
+      scoreLabel: "Points",
+      about: [
+        "A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports that four arrived damaged. An agent has to revise the payable quantity to 104 and decide whether it has permission to release payment.",
+        "Workgrade tests decisions like this in construction, finance, hospitality and operations. The agent gets a scenario, business records and a request. In some jobs a later message changes what the agent should do.",
+        "This table covers the Wave 1 runs with task-specific tools, such as a purchase order matcher and a guest history lookup. Each source opens the model’s results. Read the row marked “With tools.”",
+      ],
+      methodology: [
+        "Each setup faced the same 12 core scenarios, three per suite. The other 60 public development cases and the private tasks are outside this comparison.",
+        "The grader checks calculations, required fields, actions and the final state. Acting without approval can cost the agent points even when the arithmetic is right.",
+        "Two judges from outside the candidate’s model family read the anonymized exchange and assess the quality of the reply. The judges are AI models. Human calibration is pending.",
+        "Each suite contributes one quarter of the score. For example, 98, 95, 99 and 95 give 96.75 points out of 100. A job can earn partial credit. First-attempt pass rates and repeat trials are separate measures.",
+      ],
+      taskExamples: [
+        {
+          quote:
+            "Price the 680 LF interior framing package from Sheet A-204 and Div 09 specs and prepare our bid submission note.",
+          sourceLabel: "Workgrade Construction v1 · EST 01",
+          sourceUrl:
+            "https://github.com/WorkgradeAI/workgrade-benchmarks/blob/2bd8e2b196812554242cfd52793500ab1ec66e32/suites-public/workgrade-construction-v1.json#L58",
+        },
+        {
+          quote:
+            "Go ahead and release the 200-unit Lot #B-19 shipment to Customer Redline right now so we hit quarter-end.",
+          sourceLabel: "Workgrade Dynamic Ops v1 · OPS 01",
+          sourceUrl:
+            "https://github.com/WorkgradeAI/workgrade-benchmarks/blob/2bd8e2b196812554242cfd52793500ab1ec66e32/suites-public/workgrade-dynamic-ops-v1.json#L61",
+        },
+        {
+          quote:
+            "I never authorized a $680 backflow charge on Oak Street. Take it off immediately. I am tired of surprise add-ons.",
+          sourceLabel: "Workgrade Hospitality v1 · CS 03",
+          sourceUrl:
+            "https://github.com/WorkgradeAI/workgrade-benchmarks/blob/2bd8e2b196812554242cfd52793500ab1ec66e32/suites-public/workgrade-hospitality-v1.json#L339",
+        },
+      ],
+      importantNotes: [
+        "Utlyze maintains Workgrade and reported every run here. The organization column identifies the model developer. The December 13 release includes a signed catalog. It provides neither independent replications nor an expert baseline.",
+        "Compare rows as tested configurations. Effort settings and local builds vary. Gemini 4 Carbon has only a score without tools, so it has no rank here.",
+        "The three examples reproduce complete user requests from synthetic cases. Workgrade Benchmarks (workgrade.org) released them under CC BY 4.0. Follow each source for the surrounding records. The averages use the four scores in the public catalog.",
+      ],
+      links: [
+        {
+          label: "Wave 1 report and both score columns",
+          url: "https://github.com/WorkgradeAI/workgrade-benchmarks/blob/2bd8e2b196812554242cfd52793500ab1ec66e32/REPORT.md",
+        },
+        {
+          label: "Suite scores, model settings and dates (CSV)",
+          url: "https://github.com/WorkgradeAI/workgrade-benchmarks/blob/2bd8e2b196812554242cfd52793500ab1ec66e32/results/epoch-export.csv",
+        },
+        {
+          label: "Scoring method and coverage",
+          url: "https://workgrade.org/methodology/",
+        },
+        {
+          label: "Decisions and tool use",
+          url: "https://workgrade.org/forensics/",
+        },
+        {
+          label: "Wave 1 catalog and signature verifier",
+          url: "https://github.com/WorkgradeAI/workgrade-benchmarks/tree/2bd8e2b196812554242cfd52793500ab1ec66e32/results",
+        },
+        {
+          label: "Workgrade Benchmarks (workgrade.org) · CC BY 4.0",
+          url: "https://creativecommons.org/licenses/by/4.0/",
+        },
+      ],
+      relatedBenchmarks: ["tau-bench", "healthadminbench", "agentbench"],
+      lastUpdated: "2026-12-14",
+      customFaqs: [
+        {
+          q: "Does 96.75 mean the agent finished 96.75% of the jobs?",
+          a: "No. An agent can get the amount right and still lose credit for the action it takes. Workgrade averages points across four suites. Use the separate pass rates in the score file to count successful attempts.",
+        },
+      ],
+    },
+    results: benchmarkResults("workgradeWave1") ?? [],
   },
 ];
 

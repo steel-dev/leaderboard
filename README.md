@@ -268,6 +268,22 @@ Model evals / reasoning · Model scope · 10 entries tracked
 
 [See all 10 entries →](https://leaderboard.steel.dev/leaderboards/agentbench)
 
+---
+
+### [Workgrade Wave 1 (tools)](https://leaderboard.steel.dev/leaderboards/workgrade-wave-1)
+
+Model evals / reasoning · Agent scope · 11 entries tracked
+
+| Rank | System | Organization | Points |
+| ---: | ------ | ------------ | ----- |
+| 1 | Claude Fable 5.2 | Anthropic | [96.75/100](https://workgrade.org/results/?study=core#model-claude-fable-5-2) |
+| 2 | Claude Opus 5.5 | Anthropic | [96.00/100](https://workgrade.org/results/?study=core#model-claude-opus-5-5) |
+| 2 | Claude Sonnet 5.5 | Anthropic | [96.00/100](https://workgrade.org/results/?study=core#model-claude-sonnet-5-5) |
+| 4 | GPT-6.2 Sol | OpenAI | [95.00/100](https://workgrade.org/results/?study=core#model-gpt-6.2-sol) |
+| 4 | Grok 4.7 | xAI | [95.00/100](https://workgrade.org/results/?study=core#model-grok-4.7) |
+
+[See all 11 entries →](https://leaderboard.steel.dev/leaderboards/workgrade-wave-1)
+
 <!-- LEADERBOARDS:END -->
 
 ## How to read these tables
