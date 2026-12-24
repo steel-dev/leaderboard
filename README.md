@@ -224,17 +224,17 @@ Browser agents · Agent scope · 11 entries tracked
 
 ### [Online-Mind2Web](https://leaderboard.steel.dev/leaderboards/online-mind2web)
 
-Browser agents · Agent scope · 25 entries tracked
+Browser agents · Agent scope · 26 entries tracked
 
 | Rank | System | Organization | Score |
 | ---: | ------ | ------------ | ----- |
 | 1 | Browser Use Cloud (bu-max) **(new)** | Browser-Use | [97.0%](https://browser-use.com/posts/online-mind2web-benchmark) |
-| 2 | GPT-5.4 Native Computer Use | OpenAI | [93.0%](https://openai.com/index/introducing-gpt-5-4/) |
-| 3 | ABP + Claude Opus 4.6 | theredsix | [90.53%](https://github.com/theredsix/abp-online-mind2web-results) |
-| 4 | TinyFish | TinyFish AI | [90.0%](https://www.tinyfish.ai/blog/mind2web) |
-| 5 | CUAWright + GPT-5.5 **(new)** | Microsoft Research / Academic Research | [89.4%](https://arxiv.org/html/2610.04116v1) |
+| 2 | Action Index + GPT-5.6 Luna **(new)** | Anchor Browser | [93.3%](https://anchorbrowser.io/blog/action-index) |
+| 3 | GPT-5.4 Native Computer Use | OpenAI | [93.0%](https://openai.com/index/introducing-gpt-5-4/) |
+| 4 | ABP + Claude Opus 4.6 | theredsix | [90.53%](https://github.com/theredsix/abp-online-mind2web-results) |
+| 5 | TinyFish | TinyFish AI | [90.0%](https://www.tinyfish.ai/blog/mind2web) |
 
-[See all 25 entries →](https://leaderboard.steel.dev/leaderboards/online-mind2web)
+[See all 26 entries →](https://leaderboard.steel.dev/leaderboards/online-mind2web)
 
 ---
 
