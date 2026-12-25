@@ -128,17 +128,17 @@ Coding · Model scope · 25 entries tracked
 
 ### [Aider](https://leaderboard.steel.dev/leaderboards/aider)
 
-Coding · Model scope · 15 entries tracked
+Coding · Model scope · 16 entries tracked
 
 | Rank | System | Organization | Score |
 | ---: | ------ | ------------ | ----- |
-| 1 | gpt-5 (high) | OpenAI | [88.0%](https://aider.chat/docs/leaderboards/) |
-| 2 | gpt-5 (medium) | OpenAI | [86.7%](https://aider.chat/docs/leaderboards/) |
-| 3 | o3-pro (high) | OpenAI | [84.9%](https://aider.chat/docs/leaderboards/) |
-| 4 | gemini-2.5-pro-preview-06-05 (32k think) | Google | [83.1%](https://aider.chat/docs/leaderboards/) |
-| 5 | o3 (high) | OpenAI | [81.3%](https://aider.chat/docs/leaderboards/) |
+| 1 | Gnomon v0.6.21 (DeepSeek-V4.1-Flash, medium) | Gnomon | [99.6%](https://github.com/eljaplacido/gnomonharness/blob/4ef6f3083f48fbc7a7005fedf1392dc13e45fc2f/benchmarks/results/aider-polyglot-v0621-2026-12-22/REPORT.md) |
+| 2 | gpt-5 (high) | OpenAI | [88.0%](https://aider.chat/docs/leaderboards/) |
+| 3 | gpt-5 (medium) | OpenAI | [86.7%](https://aider.chat/docs/leaderboards/) |
+| 4 | o3-pro (high) | OpenAI | [84.9%](https://aider.chat/docs/leaderboards/) |
+| 5 | gemini-2.5-pro-preview-06-05 (32k think) | Google | [83.1%](https://aider.chat/docs/leaderboards/) |
 
-[See all 15 entries →](https://leaderboard.steel.dev/leaderboards/aider)
+[See all 16 entries →](https://leaderboard.steel.dev/leaderboards/aider)
 
 ---
 
