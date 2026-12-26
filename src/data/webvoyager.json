@@ -2,6 +2,18 @@
   "webvoyager": [
     {
       "rank": 1,
+      "systemName": "AutoCua + Gemini 4 Neon",
+      "organization": "AutoCua",
+      "scoreDisplay": "99.84%",
+      "scoreValue": 99.84,
+      "sourceUrl": "https://github.com/ComputerUseAgent/Benchmark/tree/main/webvoyager",
+      "repoUrl": "https://github.com/ComputerUseAgent/AutoCua",
+      "notesShort": "Self-reported; 607/608 after 11 documented exclusions (information no longer exists or needs an account) from the 619-task Alumnium set; GPT-5.5 Alumnium-vanilla judge; all per-task verdicts and judged screenshots public.",
+      "reportedAt": "2026-12-07",
+      "isNew": true
+    },
+    {
+      "rank": 2,
       "systemName": "browser-control (Fable 5)",
       "organization": "Om Labs",
       "scoreDisplay": "99.19%",
@@ -13,7 +25,7 @@
       "isNew": true
     },
     {
-      "rank": 2,
+      "rank": 3,
       "systemName": "Alumnium",
       "organization": "Alumnium",
       "scoreDisplay": "98.5%",
@@ -25,7 +37,7 @@
       "isNew": true
     },
     {
-      "rank": 3,
+      "rank": 4,
       "systemName": "Webwright (Qwen3.8-Max)",
       "organization": "Beijing XingYun Digital Technology Co., Ltd",
       "scoreDisplay": "97.39%",
@@ -36,7 +48,7 @@
       "isNew": true
     },
     {
-      "rank": 4,
+      "rank": 5,
       "systemName": "Surfer 2",
       "organization": "H Company",
       "scoreDisplay": "97.1%",
@@ -46,7 +58,7 @@
       "reportedAt": "2025-10"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "systemName": "Magnitude",
       "organization": "Magnitude",
       "scoreDisplay": "93.9%",
@@ -57,7 +69,7 @@
       "reportedAt": "2025-07"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "systemName": "Lingxi AI Assistant (Kimi-K3)",
       "organization": "China Mobile (Hangzhou) Information Technology Co., Ltd",
       "scoreDisplay": "92.68%",
@@ -68,7 +80,7 @@
       "isNew": true
     },
     {
-      "rank": 7,
+      "rank": 8,
       "systemName": "Surfer-H + Holo1",
       "organization": "H Company",
       "scoreDisplay": "92.2%",
@@ -79,7 +91,7 @@
       "reportedAt": "2025-06"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "systemName": "browser-control (Opus 4.8)",
       "organization": "browser-control",
       "scoreDisplay": "90.41%",
@@ -91,7 +103,7 @@
       "isNew": true
     },
     {
-      "rank": 9,
+      "rank": 10,
       "systemName": "Browserable",
       "organization": "Browserable",
       "scoreDisplay": "90.4%",
@@ -102,7 +114,7 @@
       "reportedAt": "2025-04"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "systemName": "Browser Use",
       "organization": "Browser Use",
       "scoreDisplay": "89.1%",
@@ -113,7 +125,7 @@
       "reportedAt": "2024-12"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "systemName": "GLM-5V-Turbo",
       "organization": "Z.ai",
       "scoreDisplay": "88.5%",
@@ -124,7 +136,7 @@
       "isNew": true
     },
     {
-      "rank": 12,
+      "rank": 13,
       "systemName": "Agent Kura",
       "organization": "Kura",
       "scoreDisplay": "87.0%",
@@ -134,7 +146,7 @@
       "reportedAt": "2024-11"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "systemName": "Operator",
       "organization": "OpenAI",
       "scoreDisplay": "87%",
@@ -144,7 +156,7 @@
       "reportedAt": "2025-01"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "systemName": "Notte",
       "organization": "Notte",
       "scoreDisplay": "86.2%",
@@ -155,7 +167,7 @@
       "reportedAt": "2025-04"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "systemName": "Skyvern 2.0",
       "organization": "Skyvern",
       "scoreDisplay": "85.85%",
@@ -166,7 +178,7 @@
       "reportedAt": "2025-01"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "systemName": "Project Mariner",
       "organization": "Google",
       "scoreDisplay": "83.5%",
@@ -176,7 +188,7 @@
       "reportedAt": "2024-12"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "systemName": "Wuying-Browser-Agent-27B",
       "organization": "Alibaba Cloud",
       "scoreDisplay": "80.6%",
@@ -187,7 +199,7 @@
       "isNew": true
     },
     {
-      "rank": 18,
+      "rank": 19,
       "systemName": "Agent-E",
       "organization": "Emergence AI",
       "scoreDisplay": "73.2%",
@@ -198,7 +210,7 @@
       "reportedAt": "2024-07"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "systemName": "WebSight",
       "organization": "Academic Research",
       "scoreDisplay": "68%",
@@ -208,7 +220,7 @@
       "reportedAt": "2025-08"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "systemName": "Runner H 0.1",
       "organization": "H Company",
       "scoreDisplay": "67%",
@@ -218,7 +230,7 @@
       "reportedAt": "2025-03"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "systemName": "WebVoyager",
       "organization": "Academic Research",
       "scoreDisplay": "59.1%",
@@ -229,7 +241,7 @@
       "reportedAt": "2024-01"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "systemName": "Anthropic Computer Use 3.5",
       "organization": "Anthropic",
       "scoreDisplay": "56.0%",
@@ -239,7 +251,7 @@
       "reportedAt": "2024-11"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "systemName": "WILBUR",
       "organization": "Bardeen / UC Berkeley",
       "scoreDisplay": "53%",
@@ -249,7 +261,7 @@
       "reportedAt": "2024-04"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "systemName": "GPT-4 (All Tools)",
       "organization": "OpenAI",
       "scoreDisplay": "30.8%",
